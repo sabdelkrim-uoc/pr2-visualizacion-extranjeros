@@ -150,6 +150,13 @@ prov["pct_mujeres_ext"] = 100 * prov.ext_mujeres / prov.ext_total
 prov["pct_mujeres_tot"] = 100 * prov.tot_mujeres / prov.tot_total
 prov["tasa_afil_ext_muj"] = 100 * prov.ext_mujeres / prov.pob_ext_15_64_muj
 prov["tasa_afil_ext_hom"] = 100 * prov.ext_hombres / (prov.pob_ext_15_64 - prov.pob_ext_15_64_muj)
+# Peso de los sistemas especiales Agrario y Hogar entre los afiliados extranjeros de cada provincia.
+# (La tabla por sección CNAE excluye estos sistemas, así que el perfil agrario se mide aquí.)
+reg_prov = extsex[extsex.sexo == "TOTAL SEXO"].pivot_table(index="cod", columns="regimen", values="afil")
+prov["pct_agrario_ext"] = 100 * reg_prov["SISTEMA ESPECIAL AGRARIO"] / reg_prov["TOTAL REGIMEN"]
+prov["pct_hogar_ext"] = 100 * reg_prov["SISTEMA ESPECIAL EMPLEADOS HOGAR"] / reg_prov["TOTAL REGIMEN"]
+prov["perfil"] = prov["pct_agrario_ext"].map(
+    lambda x: "Agraria (20 % o más en el Sistema Agrario)" if x >= 20 else "Resto de provincias")
 noue = ps[ps.secc == "TOTAL"].set_index("cod")
 prov["pct_noUE"] = 100 * noue.ext_noUE / noue.ext
 
@@ -346,8 +353,15 @@ def redondear(c):
     return [redondear(x) for x in c] if isinstance(c[0], list) else [round(c[0], 3), round(c[1], 3)]
 
 
+def desplazar(c, dx, dy):
+    return [desplazar(x, dx, dy) for x in c] if isinstance(c[0], list) else [c[0] + dx, c[1] + dy]
+
+
 for f in geo["features"]:
     cod = int(f["properties"]["cod_prov"])
+    # Canarias (35 y 38) se acercan a la península como recuadro (práctica habitual en mapas de España)
+    if cod in (35, 38):
+        f["geometry"]["coordinates"] = desplazar(f["geometry"]["coordinates"], 5.5, 6.8)
     props = {"cod_prov": cod}
     props.update({k: (None if pd.isna(v) else (v.item() if hasattr(v, "item") else v)) for k, v in ind.loc[cod].items()})
     f["properties"] = props
