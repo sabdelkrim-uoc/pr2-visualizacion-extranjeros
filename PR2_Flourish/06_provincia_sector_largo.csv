@@ -1,0 +1,1093 @@
+cod,provincia,secc,sector,ext,total,pct_ext
+1,Araba/Álava,A,Agricultura y pesca,102.76,2067.38,4.97
+1,Araba/Álava,B,Ind. extractivas,3.0,94.24,3.18
+1,Araba/Álava,C,Industria manufacturera,2584.67,38134.24,6.78
+1,Araba/Álava,D,Energía,9.67,217.86,4.44
+1,Araba/Álava,E,Agua y residuos,145.81,1353.9,10.77
+1,Araba/Álava,F,Construcción,2514.43,8096.67,31.06
+1,Araba/Álava,G,Comercio,2920.29,18312.33,15.95
+1,Araba/Álava,H,Transporte y almacenamiento,1654.05,8767.05,18.87
+1,Araba/Álava,I,Hostelería,3182.0,10428.05,30.51
+1,Araba/Álava,J,Edición y medios,22.48,757.71,2.97
+1,Araba/Álava,K,Telecom. e informática,101.29,2611.48,3.88
+1,Araba/Álava,L,Finanzas y seguros,32.48,1688.19,1.92
+1,Araba/Álava,M,Inmobiliarias,35.81,803.24,4.46
+1,Araba/Álava,N,Act. profesionales y técnicas,499.71,7944.62,6.29
+1,Araba/Álava,O,Act. administrativas,3708.29,14756.81,25.13
+1,Araba/Álava,P,Administración pública,203.67,13992.48,1.46
+1,Araba/Álava,Q,Educación,338.71,13863.14,2.44
+1,Araba/Álava,R,Sanidad y servicios sociales,1365.9,20303.86,6.73
+1,Araba/Álava,S,Arte y ocio,290.62,3248.43,8.95
+1,Araba/Álava,T,Otros servicios,924.19,5464.14,16.91
+1,Araba/Álava,U,Hogares (empleo doméstico),1.43,14.67,9.75
+2,Albacete,A,Agricultura y pesca,413.33,6322.14,6.54
+2,Albacete,B,Ind. extractivas,23.86,228.38,10.45
+2,Albacete,C,Industria manufacturera,1854.76,22600.67,8.21
+2,Albacete,D,Energía,22.81,506.48,4.5
+2,Albacete,E,Agua y residuos,68.1,1375.71,4.95
+2,Albacete,F,Construcción,1746.62,11959.1,14.6
+2,Albacete,G,Comercio,1401.14,21869.14,6.41
+2,Albacete,H,Transporte y almacenamiento,1501.38,8178.76,18.36
+2,Albacete,I,Hostelería,2435.1,11806.29,20.63
+2,Albacete,J,Edición y medios,11.43,385.57,2.96
+2,Albacete,K,Telecom. e informática,79.62,1623.0,4.91
+2,Albacete,L,Finanzas y seguros,28.62,2204.38,1.3
+2,Albacete,M,Inmobiliarias,30.48,733.14,4.16
+2,Albacete,N,Act. profesionales y técnicas,150.76,5230.43,2.88
+2,Albacete,O,Act. administrativas,618.38,7582.95,8.15
+2,Albacete,P,Administración pública,149.24,9779.67,1.53
+2,Albacete,Q,Educación,207.38,7779.81,2.67
+2,Albacete,R,Sanidad y servicios sociales,535.71,18289.14,2.93
+2,Albacete,S,Arte y ocio,119.38,2461.33,4.85
+2,Albacete,T,Otros servicios,497.43,6302.24,7.89
+2,Albacete,U,Hogares (empleo doméstico),3.81,81.76,4.66
+3,Alicante/Alacant,A,Agricultura y pesca,816.52,5536.95,14.75
+3,Alicante/Alacant,B,Ind. extractivas,42.0,664.62,6.32
+3,Alicante/Alacant,C,Industria manufacturera,9510.43,83692.14,11.36
+3,Alicante/Alacant,D,Energía,59.67,771.86,7.73
+3,Alicante/Alacant,E,Agua y residuos,432.38,7421.48,5.83
+3,Alicante/Alacant,F,Construcción,21400.43,66011.38,32.42
+3,Alicante/Alacant,G,Comercio,24703.29,138911.1,17.78
+3,Alicante/Alacant,H,Transporte y almacenamiento,8795.19,37326.62,23.56
+3,Alicante/Alacant,I,Hostelería,42497.33,99955.48,42.52
+3,Alicante/Alacant,J,Edición y medios,433.52,2194.9,19.75
+3,Alicante/Alacant,K,Telecom. e informática,3684.05,15106.43,24.39
+3,Alicante/Alacant,L,Finanzas y seguros,1059.57,10844.38,9.77
+3,Alicante/Alacant,M,Inmobiliarias,6068.86,16300.62,37.23
+3,Alicante/Alacant,N,Act. profesionales y técnicas,6262.14,36957.62,16.94
+3,Alicante/Alacant,O,Act. administrativas,12931.05,51127.43,25.29
+3,Alicante/Alacant,P,Administración pública,565.19,33684.05,1.68
+3,Alicante/Alacant,Q,Educación,3522.0,52751.24,6.68
+3,Alicante/Alacant,R,Sanidad y servicios sociales,5781.95,73254.62,7.89
+3,Alicante/Alacant,S,Arte y ocio,2864.24,16707.62,17.14
+3,Alicante/Alacant,T,Otros servicios,8667.1,33442.0,25.92
+3,Alicante/Alacant,U,Hogares (empleo doméstico),235.0,1838.33,12.78
+4,Almería,A,Agricultura y pesca,2574.86,23815.24,10.81
+4,Almería,B,Ind. extractivas,73.1,652.48,11.2
+4,Almería,C,Industria manufacturera,2137.29,15477.67,13.81
+4,Almería,D,Energía,17.0,314.67,5.4
+4,Almería,E,Agua y residuos,141.29,2868.48,4.93
+4,Almería,F,Construcción,5969.05,20006.29,29.84
+4,Almería,G,Comercio,16017.48,70289.48,22.79
+4,Almería,H,Transporte y almacenamiento,5729.0,19795.52,28.94
+4,Almería,I,Hostelería,7686.67,24299.57,31.63
+4,Almería,J,Edición y medios,56.67,539.57,10.5
+4,Almería,K,Telecom. e informática,416.71,2792.38,14.92
+4,Almería,L,Finanzas y seguros,162.81,4466.57,3.65
+4,Almería,M,Inmobiliarias,451.67,2716.9,16.62
+4,Almería,N,Act. profesionales y técnicas,848.57,10638.52,7.98
+4,Almería,O,Act. administrativas,2224.38,13487.52,16.49
+4,Almería,P,Administración pública,213.81,13935.38,1.53
+4,Almería,Q,Educación,802.52,17572.9,4.57
+4,Almería,R,Sanidad y servicios sociales,2466.95,30397.86,8.12
+4,Almería,S,Arte y ocio,562.76,4559.33,12.34
+4,Almería,T,Otros servicios,2119.52,10585.76,20.02
+4,Almería,U,Hogares (empleo doméstico),40.33,212.1,19.01
+5,Ávila,A,Agricultura y pesca,210.62,3884.57,5.42
+5,Ávila,B,Ind. extractivas,25.0,159.76,15.65
+5,Ávila,C,Industria manufacturera,769.14,5327.67,14.44
+5,Ávila,D,Energía,5.29,157.9,3.35
+5,Ávila,E,Agua y residuos,10.43,432.9,2.41
+5,Ávila,F,Construcción,923.62,4948.1,18.67
+5,Ávila,G,Comercio,733.24,7204.24,10.18
+5,Ávila,H,Transporte y almacenamiento,379.1,2065.67,18.35
+5,Ávila,I,Hostelería,1484.71,5907.48,25.13
+5,Ávila,J,Edición y medios,8.24,129.19,6.38
+5,Ávila,K,Telecom. e informática,22.81,208.33,10.95
+5,Ávila,L,Finanzas y seguros,17.19,1146.62,1.5
+5,Ávila,M,Inmobiliarias,25.71,276.95,9.28
+5,Ávila,N,Act. profesionales y técnicas,58.76,1728.29,3.4
+5,Ávila,O,Act. administrativas,320.76,2545.29,12.6
+5,Ávila,P,Administración pública,106.71,4617.33,2.31
+5,Ávila,Q,Educación,115.43,4205.33,2.74
+5,Ávila,R,Sanidad y servicios sociales,631.81,8437.0,7.49
+5,Ávila,S,Arte y ocio,81.86,794.71,10.3
+5,Ávila,T,Otros servicios,266.05,2439.1,10.91
+5,Ávila,U,Hogares (empleo doméstico),4.76,118.24,4.03
+6,Badajoz,A,Agricultura y pesca,252.0,11295.24,2.23
+6,Badajoz,B,Ind. extractivas,40.1,509.33,7.87
+6,Badajoz,C,Industria manufacturera,776.81,20252.71,3.84
+6,Badajoz,D,Energía,11.48,811.1,1.42
+6,Badajoz,E,Agua y residuos,48.71,2625.33,1.86
+6,Badajoz,F,Construcción,1208.38,16997.81,7.11
+6,Badajoz,G,Comercio,1700.24,35851.95,4.74
+6,Badajoz,H,Transporte y almacenamiento,1494.86,10685.57,13.99
+6,Badajoz,I,Hostelería,2474.95,16849.43,14.69
+6,Badajoz,J,Edición y medios,16.81,889.24,1.89
+6,Badajoz,K,Telecom. e informática,112.67,2590.95,4.35
+6,Badajoz,L,Finanzas y seguros,51.19,3928.24,1.3
+6,Badajoz,M,Inmobiliarias,36.0,1118.52,3.22
+6,Badajoz,N,Act. profesionales y técnicas,271.67,11237.33,2.42
+6,Badajoz,O,Act. administrativas,643.0,13215.43,4.87
+6,Badajoz,P,Administración pública,226.67,29295.67,0.77
+6,Badajoz,Q,Educación,230.86,14679.9,1.57
+6,Badajoz,R,Sanidad y servicios sociales,1514.67,30886.38,4.9
+6,Badajoz,S,Arte y ocio,190.1,3447.57,5.51
+6,Badajoz,T,Otros servicios,513.76,10680.33,4.81
+6,Badajoz,U,Hogares (empleo doméstico),3.67,72.62,5.05
+7,"Balears, Illes",A,Agricultura y pesca,544.24,3893.33,13.98
+7,"Balears, Illes",B,Ind. extractivas,51.38,420.0,12.23
+7,"Balears, Illes",C,Industria manufacturera,5444.1,24608.86,22.12
+7,"Balears, Illes",D,Energía,46.43,774.67,5.99
+7,"Balears, Illes",E,Agua y residuos,664.0,6054.33,10.97
+7,"Balears, Illes",F,Construcción,29428.29,68136.1,43.19
+7,"Balears, Illes",G,Comercio,16420.76,77472.19,21.2
+7,"Balears, Illes",H,Transporte y almacenamiento,4866.67,29012.38,16.77
+7,"Balears, Illes",I,Hostelería,28568.43,79593.19,35.89
+7,"Balears, Illes",J,Edición y medios,434.52,2792.57,15.56
+7,"Balears, Illes",K,Telecom. e informática,1618.52,8248.14,19.62
+7,"Balears, Illes",L,Finanzas y seguros,563.9,6447.1,8.75
+7,"Balears, Illes",M,Inmobiliarias,3781.1,10098.71,37.44
+7,"Balears, Illes",N,Act. profesionales y técnicas,5291.81,27802.05,19.03
+7,"Balears, Illes",O,Act. administrativas,13149.05,42448.38,30.98
+7,"Balears, Illes",P,Administración pública,671.48,25885.48,2.59
+7,"Balears, Illes",Q,Educación,3003.14,34915.81,8.6
+7,"Balears, Illes",R,Sanidad y servicios sociales,4472.76,52759.57,8.48
+7,"Balears, Illes",S,Arte y ocio,2708.52,12876.81,21.03
+7,"Balears, Illes",T,Otros servicios,6346.43,22890.62,27.73
+7,"Balears, Illes",U,Hogares (empleo doméstico),251.86,814.67,30.92
+8,Barcelona,A,Agricultura y pesca,1501.67,8233.05,18.24
+8,Barcelona,B,Ind. extractivas,127.76,1641.29,7.78
+8,Barcelona,C,Industria manufacturera,43298.86,344314.57,12.58
+8,Barcelona,D,Energía,482.48,3877.0,12.44
+8,Barcelona,E,Agua y residuos,2634.14,23979.43,10.98
+8,Barcelona,F,Construcción,61560.48,173373.81,35.51
+8,Barcelona,G,Comercio,97115.48,479870.24,20.24
+8,Barcelona,H,Transporte y almacenamiento,36664.57,173676.52,21.11
+8,Barcelona,I,Hostelería,88957.67,208550.81,42.66
+8,Barcelona,J,Edición y medios,3268.33,27890.95,11.72
+8,Barcelona,K,Telecom. e informática,34792.86,131585.62,26.44
+8,Barcelona,L,Finanzas y seguros,4930.86,57476.86,8.58
+8,Barcelona,M,Inmobiliarias,6041.38,43682.43,13.83
+8,Barcelona,N,Act. profesionales y técnicas,45969.29,243017.19,18.92
+8,Barcelona,O,Act. administrativas,71688.81,269653.24,26.59
+8,Barcelona,P,Administración pública,2624.29,133079.62,1.97
+8,Barcelona,Q,Educación,18382.95,212848.71,8.64
+8,Barcelona,R,Sanidad y servicios sociales,28567.14,290690.67,9.83
+8,Barcelona,S,Arte y ocio,8810.9,68961.71,12.78
+8,Barcelona,T,Otros servicios,23781.9,103886.57,22.89
+8,Barcelona,U,Hogares (empleo doméstico),533.95,4123.62,12.95
+9,Burgos,A,Agricultura y pesca,672.48,5964.76,11.27
+9,Burgos,B,Ind. extractivas,35.81,464.48,7.71
+9,Burgos,C,Industria manufacturera,3323.52,34521.38,9.63
+9,Burgos,D,Energía,10.71,389.81,2.75
+9,Burgos,E,Agua y residuos,125.62,1422.05,8.83
+9,Burgos,F,Construcción,2814.29,10816.62,26.02
+9,Burgos,G,Comercio,2468.76,19099.19,12.93
+9,Burgos,H,Transporte y almacenamiento,1773.76,7945.71,22.32
+9,Burgos,I,Hostelería,3794.14,12693.38,29.89
+9,Burgos,J,Edición y medios,11.71,481.38,2.43
+9,Burgos,K,Telecom. e informática,65.86,914.76,7.2
+9,Burgos,L,Finanzas y seguros,49.71,2092.19,2.38
+9,Burgos,M,Inmobiliarias,48.67,1012.05,4.81
+9,Burgos,N,Act. profesionales y técnicas,342.81,6319.86,5.42
+9,Burgos,O,Act. administrativas,2723.29,10498.14,25.94
+9,Burgos,P,Administración pública,142.19,6526.52,2.18
+9,Burgos,Q,Educación,352.29,11934.24,2.95
+9,Burgos,R,Sanidad y servicios sociales,1764.29,18857.71,9.36
+9,Burgos,S,Arte y ocio,280.81,2440.86,11.5
+9,Burgos,T,Otros servicios,688.86,5458.62,12.62
+9,Burgos,U,Hogares (empleo doméstico),17.29,129.71,13.33
+10,Cáceres,A,Agricultura y pesca,67.52,6979.95,0.97
+10,Cáceres,B,Ind. extractivas,10.0,204.14,4.9
+10,Cáceres,C,Industria manufacturera,608.19,11074.95,5.49
+10,Cáceres,D,Energía,4.0,759.38,0.53
+10,Cáceres,E,Agua y residuos,36.14,1496.81,2.41
+10,Cáceres,F,Construcción,975.81,12632.1,7.72
+10,Cáceres,G,Comercio,910.33,18254.95,4.99
+10,Cáceres,H,Transporte y almacenamiento,459.1,4388.38,10.46
+10,Cáceres,I,Hostelería,1656.43,12035.1,13.76
+10,Cáceres,J,Edición y medios,6.0,323.71,1.85
+10,Cáceres,K,Telecom. e informática,52.0,1307.76,3.98
+10,Cáceres,L,Finanzas y seguros,13.43,1892.48,0.71
+10,Cáceres,M,Inmobiliarias,23.48,628.05,3.74
+10,Cáceres,N,Act. profesionales y técnicas,162.95,5502.9,2.96
+10,Cáceres,O,Act. administrativas,264.95,6752.0,3.92
+10,Cáceres,P,Administración pública,128.29,15861.19,0.81
+10,Cáceres,Q,Educación,187.43,9746.24,1.92
+10,Cáceres,R,Sanidad y servicios sociales,1073.38,20102.86,5.34
+10,Cáceres,S,Arte y ocio,219.95,2861.52,7.69
+10,Cáceres,T,Otros servicios,417.76,6017.24,6.94
+10,Cáceres,U,Hogares (empleo doméstico),4.24,108.38,3.91
+11,Cádiz,A,Agricultura y pesca,108.14,4653.62,2.32
+11,Cádiz,B,Ind. extractivas,2.0,352.81,0.57
+11,Cádiz,C,Industria manufacturera,1922.29,37023.33,5.19
+11,Cádiz,D,Energía,18.95,678.76,2.79
+11,Cádiz,E,Agua y residuos,49.05,5102.0,0.96
+11,Cádiz,F,Construcción,2574.52,32908.86,7.82
+11,Cádiz,G,Comercio,3543.1,66272.48,5.35
+11,Cádiz,H,Transporte y almacenamiento,1144.05,19758.86,5.79
+11,Cádiz,I,Hostelería,6097.48,48979.9,12.45
+11,Cádiz,J,Edición y medios,49.48,1242.71,3.98
+11,Cádiz,K,Telecom. e informática,363.52,3226.9,11.27
+11,Cádiz,L,Finanzas y seguros,101.95,4699.81,2.17
+11,Cádiz,M,Inmobiliarias,411.0,4778.67,8.6
+11,Cádiz,N,Act. profesionales y técnicas,912.9,17391.29,5.25
+11,Cádiz,O,Act. administrativas,1195.81,28759.33,4.16
+11,Cádiz,P,Administración pública,158.05,25703.71,0.61
+11,Cádiz,Q,Educación,1154.05,28714.62,4.02
+11,Cádiz,R,Sanidad y servicios sociales,1539.62,52091.57,2.96
+11,Cádiz,S,Arte y ocio,499.33,8285.76,6.03
+11,Cádiz,T,Otros servicios,1175.43,17820.05,6.6
+11,Cádiz,U,Hogares (empleo doméstico),23.29,893.71,2.61
+12,Castellón/Castelló,A,Agricultura y pesca,520.1,4266.0,12.19
+12,Castellón/Castelló,B,Ind. extractivas,22.86,326.29,7.01
+12,Castellón/Castelló,C,Industria manufacturera,6522.67,47385.29,13.77
+12,Castellón/Castelló,D,Energía,26.52,440.52,6.02
+12,Castellón/Castelló,E,Agua y residuos,443.62,2730.9,16.24
+12,Castellón/Castelló,F,Construcción,8145.48,21863.81,37.26
+12,Castellón/Castelló,G,Comercio,7832.0,43039.76,18.2
+12,Castellón/Castelló,H,Transporte y almacenamiento,4259.67,13509.71,31.53
+12,Castellón/Castelló,I,Hostelería,8700.24,22788.76,38.18
+12,Castellón/Castelló,J,Edición y medios,56.48,664.29,8.5
+12,Castellón/Castelló,K,Telecom. e informática,606.81,2765.81,21.94
+12,Castellón/Castelló,L,Finanzas y seguros,183.52,3472.57,5.28
+12,Castellón/Castelló,M,Inmobiliarias,386.24,2344.14,16.48
+12,Castellón/Castelló,N,Act. profesionales y técnicas,966.33,11119.24,8.69
+12,Castellón/Castelló,O,Act. administrativas,4230.29,15092.76,28.03
+12,Castellón/Castelló,P,Administración pública,440.57,13594.24,3.24
+12,Castellón/Castelló,Q,Educación,960.05,18448.95,5.2
+12,Castellón/Castelló,R,Sanidad y servicios sociales,1803.14,22256.38,8.1
+12,Castellón/Castelló,S,Arte y ocio,709.48,5215.76,13.6
+12,Castellón/Castelló,T,Otros servicios,1991.71,10053.33,19.81
+12,Castellón/Castelló,U,Hogares (empleo doméstico),116.95,365.1,32.03
+13,Ciudad Real,A,Agricultura y pesca,377.71,8275.9,4.56
+13,Ciudad Real,B,Ind. extractivas,10.0,126.67,7.89
+13,Ciudad Real,C,Industria manufacturera,1857.05,25600.71,7.25
+13,Ciudad Real,D,Energía,14.0,305.67,4.58
+13,Ciudad Real,E,Agua y residuos,34.62,1376.57,2.51
+13,Ciudad Real,F,Construcción,2723.52,16481.48,16.52
+13,Ciudad Real,G,Comercio,1898.48,24862.29,7.64
+13,Ciudad Real,H,Transporte y almacenamiento,1035.76,7968.57,13.0
+13,Ciudad Real,I,Hostelería,2596.52,12235.62,21.22
+13,Ciudad Real,J,Edición y medios,15.05,403.0,3.73
+13,Ciudad Real,K,Telecom. e informática,91.38,2795.19,3.27
+13,Ciudad Real,L,Finanzas y seguros,39.33,2443.0,1.61
+13,Ciudad Real,M,Inmobiliarias,33.71,743.05,4.54
+13,Ciudad Real,N,Act. profesionales y técnicas,203.38,6462.57,3.15
+13,Ciudad Real,O,Act. administrativas,641.38,8382.76,7.65
+13,Ciudad Real,P,Administración pública,311.43,13569.57,2.3
+13,Ciudad Real,Q,Educación,262.33,10415.14,2.52
+13,Ciudad Real,R,Sanidad y servicios sociales,778.1,21660.86,3.59
+13,Ciudad Real,S,Arte y ocio,191.38,2660.48,7.19
+13,Ciudad Real,T,Otros servicios,614.52,7335.43,8.38
+13,Ciudad Real,U,Hogares (empleo doméstico),13.71,97.29,14.09
+14,Córdoba,A,Agricultura y pesca,463.9,10013.0,4.63
+14,Córdoba,B,Ind. extractivas,2.9,211.38,1.37
+14,Córdoba,C,Industria manufacturera,1566.1,38150.29,4.11
+14,Córdoba,D,Energía,15.95,590.52,2.7
+14,Córdoba,E,Agua y residuos,20.33,2887.81,0.7
+14,Córdoba,F,Construcción,1525.33,19829.95,7.69
+14,Córdoba,G,Comercio,1711.9,42627.38,4.02
+14,Córdoba,H,Transporte y almacenamiento,757.0,11657.95,6.49
+14,Córdoba,I,Hostelería,2841.52,20632.38,13.77
+14,Córdoba,J,Edición y medios,15.0,689.1,2.18
+14,Córdoba,K,Telecom. e informática,155.86,3001.29,5.19
+14,Córdoba,L,Finanzas y seguros,35.1,4403.48,0.8
+14,Córdoba,M,Inmobiliarias,62.9,2205.9,2.85
+14,Córdoba,N,Act. profesionales y técnicas,324.81,10955.29,2.96
+14,Córdoba,O,Act. administrativas,996.24,15484.24,6.43
+14,Córdoba,P,Administración pública,143.9,17221.48,0.84
+14,Córdoba,Q,Educación,520.38,19566.0,2.66
+14,Córdoba,R,Sanidad y servicios sociales,1587.14,38374.33,4.14
+14,Córdoba,S,Arte y ocio,243.14,4353.76,5.58
+14,Córdoba,T,Otros servicios,587.48,11863.1,4.95
+14,Córdoba,U,Hogares (empleo doméstico),10.52,203.24,5.18
+15,"Coruña, A",A,Agricultura y pesca,641.29,9913.38,6.47
+15,"Coruña, A",B,Ind. extractivas,21.24,437.86,4.85
+15,"Coruña, A",C,Industria manufacturera,3061.38,55021.81,5.56
+15,"Coruña, A",D,Energía,16.0,1006.71,1.59
+15,"Coruña, A",E,Agua y residuos,94.48,3831.52,2.47
+15,"Coruña, A",F,Construcción,6123.9,40304.05,15.19
+15,"Coruña, A",G,Comercio,4962.52,71308.67,6.96
+15,"Coruña, A",H,Transporte y almacenamiento,2362.43,23609.0,10.01
+15,"Coruña, A",I,Hostelería,7826.71,37310.48,20.98
+15,"Coruña, A",J,Edición y medios,81.43,3468.43,2.35
+15,"Coruña, A",K,Telecom. e informática,745.9,14031.05,5.32
+15,"Coruña, A",L,Finanzas y seguros,159.9,8102.57,1.97
+15,"Coruña, A",M,Inmobiliarias,133.38,3334.33,4.0
+15,"Coruña, A",N,Act. profesionales y técnicas,1350.57,30681.52,4.4
+15,"Coruña, A",O,Act. administrativas,3992.38,36448.67,10.95
+15,"Coruña, A",P,Administración pública,163.52,25936.81,0.63
+15,"Coruña, A",Q,Educación,1117.19,31558.48,3.54
+15,"Coruña, A",R,Sanidad y servicios sociales,2135.1,49323.95,4.33
+15,"Coruña, A",S,Arte y ocio,568.95,9340.9,6.09
+15,"Coruña, A",T,Otros servicios,1386.05,19468.48,7.12
+15,"Coruña, A",U,Hogares (empleo doméstico),13.0,227.0,5.73
+16,Cuenca,A,Agricultura y pesca,633.38,6952.52,9.11
+16,Cuenca,B,Ind. extractivas,27.24,182.86,14.9
+16,Cuenca,C,Industria manufacturera,2856.38,11583.43,24.66
+16,Cuenca,D,Energía,2.0,152.29,1.31
+16,Cuenca,E,Agua y residuos,51.57,431.67,11.95
+16,Cuenca,F,Construcción,1571.29,6616.1,23.75
+16,Cuenca,G,Comercio,1506.86,9563.05,15.76
+16,Cuenca,H,Transporte y almacenamiento,1610.48,6472.33,24.88
+16,Cuenca,I,Hostelería,2037.9,6347.9,32.1
+16,Cuenca,J,Edición y medios,8.05,176.76,4.55
+16,Cuenca,K,Telecom. e informática,41.76,393.71,10.61
+16,Cuenca,L,Finanzas y seguros,14.14,985.24,1.44
+16,Cuenca,M,Inmobiliarias,20.38,247.81,8.22
+16,Cuenca,N,Act. profesionales y técnicas,107.43,2294.0,4.68
+16,Cuenca,O,Act. administrativas,1344.43,4355.14,30.87
+16,Cuenca,P,Administración pública,327.71,9683.9,3.38
+16,Cuenca,Q,Educación,87.67,3999.24,2.19
+16,Cuenca,R,Sanidad y servicios sociales,475.48,5071.9,9.37
+16,Cuenca,S,Arte y ocio,102.48,936.29,10.95
+16,Cuenca,T,Otros servicios,463.67,3464.86,13.38
+16,Cuenca,U,Hogares (empleo doméstico),7.0,51.57,13.57
+17,Girona,A,Agricultura y pesca,1366.67,5096.48,26.82
+17,Girona,B,Ind. extractivas,42.0,311.9,13.47
+17,Girona,C,Industria manufacturera,13917.86,58432.1,23.82
+17,Girona,D,Energía,18.14,417.19,4.35
+17,Girona,E,Agua y residuos,508.76,3269.62,15.56
+17,Girona,F,Construcción,9564.9,31589.57,30.28
+17,Girona,G,Comercio,11441.62,57995.38,19.73
+17,Girona,H,Transporte y almacenamiento,6696.62,18794.24,35.63
+17,Girona,I,Hostelería,14695.33,39672.52,37.04
+17,Girona,J,Edición y medios,89.76,1117.19,8.03
+17,Girona,K,Telecom. e informática,633.86,3868.86,16.38
+17,Girona,L,Finanzas y seguros,220.71,4314.19,5.12
+17,Girona,M,Inmobiliarias,1128.29,5536.62,20.38
+17,Girona,N,Act. profesionales y técnicas,1647.33,16459.24,10.01
+17,Girona,O,Act. administrativas,10195.05,25340.43,40.23
+17,Girona,P,Administración pública,528.43,20447.57,2.58
+17,Girona,Q,Educación,1074.33,22876.48,4.7
+17,Girona,R,Sanidad y servicios sociales,3628.57,32427.1,11.19
+17,Girona,S,Arte y ocio,1201.29,8524.38,14.09
+17,Girona,T,Otros servicios,3292.24,14637.48,22.49
+17,Girona,U,Hogares (empleo doméstico),79.24,334.48,23.69
+18,Granada,A,Agricultura y pesca,872.43,10383.43,8.4
+18,Granada,B,Ind. extractivas,13.76,469.71,2.93
+18,Granada,C,Industria manufacturera,1521.19,21175.67,7.18
+18,Granada,D,Energía,13.76,380.86,3.61
+18,Granada,E,Agua y residuos,80.57,3219.67,2.5
+18,Granada,F,Construcción,2879.48,25033.24,11.5
+18,Granada,G,Comercio,4811.0,56680.57,8.49
+18,Granada,H,Transporte y almacenamiento,1985.57,16069.57,12.36
+18,Granada,I,Hostelería,6798.1,35166.38,19.33
+18,Granada,J,Edición y medios,77.19,993.81,7.77
+18,Granada,K,Telecom. e informática,1374.86,9227.9,14.9
+18,Granada,L,Finanzas y seguros,114.29,4873.33,2.35
+18,Granada,M,Inmobiliarias,304.57,3553.19,8.57
+18,Granada,N,Act. profesionales y técnicas,1475.24,17709.86,8.33
+18,Granada,O,Act. administrativas,2180.14,21746.95,10.03
+18,Granada,P,Administración pública,280.81,22779.86,1.23
+18,Granada,Q,Educación,1140.33,25926.38,4.4
+18,Granada,R,Sanidad y servicios sociales,2041.19,44686.05,4.57
+18,Granada,S,Arte y ocio,460.52,6664.76,6.91
+18,Granada,T,Otros servicios,1277.9,14161.81,9.02
+18,Granada,U,Hogares (empleo doméstico),38.52,662.67,5.81
+19,Guadalajara,A,Agricultura y pesca,414.33,2859.38,14.49
+19,Guadalajara,B,Ind. extractivas,37.62,234.81,16.02
+19,Guadalajara,C,Industria manufacturera,2059.38,15042.05,13.69
+19,Guadalajara,D,Energía,69.95,622.52,11.24
+19,Guadalajara,E,Agua y residuos,142.81,910.05,15.69
+19,Guadalajara,F,Construcción,3065.05,8399.05,36.49
+19,Guadalajara,G,Comercio,2321.9,13230.76,17.55
+19,Guadalajara,H,Transporte y almacenamiento,3512.43,15362.24,22.86
+19,Guadalajara,I,Hostelería,2179.81,6454.33,33.77
+19,Guadalajara,J,Edición y medios,22.71,313.0,7.26
+19,Guadalajara,K,Telecom. e informática,60.33,492.86,12.24
+19,Guadalajara,L,Finanzas y seguros,35.0,1130.38,3.1
+19,Guadalajara,M,Inmobiliarias,64.24,789.43,8.14
+19,Guadalajara,N,Act. profesionales y técnicas,255.76,3424.38,7.47
+19,Guadalajara,O,Act. administrativas,4407.71,13284.0,33.18
+19,Guadalajara,P,Administración pública,192.67,6371.48,3.02
+19,Guadalajara,Q,Educación,195.81,5653.62,3.46
+19,Guadalajara,R,Sanidad y servicios sociales,1112.48,10266.52,10.84
+19,Guadalajara,S,Arte y ocio,184.29,1616.38,11.4
+19,Guadalajara,T,Otros servicios,922.9,4211.33,21.91
+19,Guadalajara,U,Hogares (empleo doméstico),19.05,107.0,17.8
+20,Gipuzkoa,A,Agricultura y pesca,160.14,1600.24,10.01
+20,Gipuzkoa,B,Ind. extractivas,1.0,98.67,1.01
+20,Gipuzkoa,C,Industria manufacturera,4133.48,69765.48,5.92
+20,Gipuzkoa,D,Energía,4.0,299.57,1.34
+20,Gipuzkoa,E,Agua y residuos,140.71,2226.33,6.32
+20,Gipuzkoa,F,Construcción,4767.57,18717.95,25.47
+20,Gipuzkoa,G,Comercio,4757.76,39288.57,12.11
+20,Gipuzkoa,H,Transporte y almacenamiento,3178.81,15441.48,20.59
+20,Gipuzkoa,I,Hostelería,8133.57,27980.19,29.07
+20,Gipuzkoa,J,Edición y medios,83.86,2696.67,3.11
+20,Gipuzkoa,K,Telecom. e informática,327.29,4520.43,7.24
+20,Gipuzkoa,L,Finanzas y seguros,75.24,6053.48,1.24
+20,Gipuzkoa,M,Inmobiliarias,91.52,1905.24,4.8
+20,Gipuzkoa,N,Act. profesionales y técnicas,1368.24,22084.86,6.2
+20,Gipuzkoa,O,Act. administrativas,3397.38,19839.52,17.12
+20,Gipuzkoa,P,Administración pública,116.0,15706.52,0.74
+20,Gipuzkoa,Q,Educación,907.48,29901.62,3.03
+20,Gipuzkoa,R,Sanidad y servicios sociales,2697.19,40788.81,6.61
+20,Gipuzkoa,S,Arte y ocio,590.62,7495.29,7.88
+20,Gipuzkoa,T,Otros servicios,1678.95,11771.71,14.26
+20,Gipuzkoa,U,Hogares (empleo doméstico),15.71,158.95,9.88
+21,Huelva,A,Agricultura y pesca,317.24,4736.86,6.7
+21,Huelva,B,Ind. extractivas,48.95,2542.48,1.93
+21,Huelva,C,Industria manufacturera,798.57,14732.9,5.42
+21,Huelva,D,Energía,13.0,388.05,3.35
+21,Huelva,E,Agua y residuos,24.1,1723.38,1.4
+21,Huelva,F,Construcción,2015.48,15871.81,12.7
+21,Huelva,G,Comercio,1981.29,27793.86,7.13
+21,Huelva,H,Transporte y almacenamiento,2186.05,9634.52,22.69
+21,Huelva,I,Hostelería,2708.71,15647.76,17.31
+21,Huelva,J,Edición y medios,22.95,442.71,5.18
+21,Huelva,K,Telecom. e informática,80.71,938.1,8.6
+21,Huelva,L,Finanzas y seguros,28.95,1968.1,1.47
+21,Huelva,M,Inmobiliarias,96.81,1282.67,7.55
+21,Huelva,N,Act. profesionales y técnicas,287.71,5788.48,4.97
+21,Huelva,O,Act. administrativas,549.24,10731.19,5.12
+21,Huelva,P,Administración pública,182.86,15241.67,1.2
+21,Huelva,Q,Educación,299.43,11868.95,2.52
+21,Huelva,R,Sanidad y servicios sociales,1559.57,23902.86,6.52
+21,Huelva,S,Arte y ocio,172.71,2451.24,7.05
+21,Huelva,T,Otros servicios,617.62,6924.52,8.92
+21,Huelva,U,Hogares (empleo doméstico),9.0,126.0,7.14
+22,Huesca,A,Agricultura y pesca,1916.43,10096.05,18.98
+22,Huesca,B,Ind. extractivas,10.67,121.19,8.8
+22,Huesca,C,Industria manufacturera,5214.95,16760.57,31.11
+22,Huesca,D,Energía,16.86,257.57,6.55
+22,Huesca,E,Agua y residuos,98.33,988.29,9.95
+22,Huesca,F,Construcción,2493.52,8637.52,28.87
+22,Huesca,G,Comercio,2573.71,12925.67,19.91
+22,Huesca,H,Transporte y almacenamiento,1102.43,4238.62,26.01
+22,Huesca,I,Hostelería,2895.95,8760.62,33.06
+22,Huesca,J,Edición y medios,39.33,368.0,10.69
+22,Huesca,K,Telecom. e informática,53.1,612.86,8.66
+22,Huesca,L,Finanzas y seguros,35.24,1109.71,3.18
+22,Huesca,M,Inmobiliarias,40.19,557.57,7.21
+22,Huesca,N,Act. profesionales y técnicas,205.52,3587.14,5.73
+22,Huesca,O,Act. administrativas,1842.71,5873.95,31.37
+22,Huesca,P,Administración pública,135.95,6358.48,2.14
+22,Huesca,Q,Educación,188.19,6161.43,3.05
+22,Huesca,R,Sanidad y servicios sociales,1079.95,11184.67,9.66
+22,Huesca,S,Arte y ocio,184.38,2096.24,8.8
+22,Huesca,T,Otros servicios,647.14,4028.1,16.07
+22,Huesca,U,Hogares (empleo doméstico),13.95,72.1,19.35
+23,Jaén,A,Agricultura y pesca,175.9,8756.76,2.01
+23,Jaén,B,Ind. extractivas,19.62,240.86,8.15
+23,Jaén,C,Industria manufacturera,1043.9,26588.9,3.93
+23,Jaén,D,Energía,16.1,387.24,4.16
+23,Jaén,E,Agua y residuos,17.86,1901.86,0.94
+23,Jaén,F,Construcción,846.14,13912.43,6.08
+23,Jaén,G,Comercio,1394.19,30267.95,4.61
+23,Jaén,H,Transporte y almacenamiento,1552.0,10322.1,15.04
+23,Jaén,I,Hostelería,1764.62,14931.71,11.82
+23,Jaén,J,Edición y medios,10.57,450.62,2.35
+23,Jaén,K,Telecom. e informática,59.05,1899.71,3.11
+23,Jaén,L,Finanzas y seguros,24.71,3068.9,0.81
+23,Jaén,M,Inmobiliarias,24.81,915.67,2.71
+23,Jaén,N,Act. profesionales y técnicas,209.38,8097.71,2.59
+23,Jaén,O,Act. administrativas,412.38,10829.95,3.81
+23,Jaén,P,Administración pública,80.9,15989.71,0.51
+23,Jaén,Q,Educación,262.29,13367.86,1.96
+23,Jaén,R,Sanidad y servicios sociales,1294.43,27879.33,4.64
+23,Jaén,S,Arte y ocio,121.48,2543.19,4.78
+23,Jaén,T,Otros servicios,373.43,8356.24,4.47
+23,Jaén,U,Hogares (empleo doméstico),4.33,175.95,2.46
+24,León,A,Agricultura y pesca,393.81,7133.19,5.52
+24,León,B,Ind. extractivas,49.38,553.52,8.92
+24,León,C,Industria manufacturera,1990.76,20633.62,9.65
+24,León,D,Energía,2.14,436.57,0.49
+24,León,E,Agua y residuos,34.33,1168.67,2.94
+24,León,F,Construcción,1952.0,12242.24,15.94
+24,León,G,Comercio,2003.43,25428.19,7.88
+24,León,H,Transporte y almacenamiento,948.0,8580.38,11.05
+24,León,I,Hostelería,3066.33,14361.29,21.35
+24,León,J,Edición y medios,20.0,569.57,3.51
+24,León,K,Telecom. e informática,97.05,1967.86,4.93
+24,León,L,Finanzas y seguros,86.29,3050.71,2.83
+24,León,M,Inmobiliarias,25.24,857.1,2.94
+24,León,N,Act. profesionales y técnicas,237.57,6654.9,3.57
+24,León,O,Act. administrativas,1330.1,11770.38,11.3
+24,León,P,Administración pública,165.05,10630.33,1.55
+24,León,Q,Educación,273.76,10786.33,2.54
+24,León,R,Sanidad y servicios sociales,1733.76,23295.81,7.44
+24,León,S,Arte y ocio,155.0,2728.9,5.68
+24,León,T,Otros servicios,696.43,7122.9,9.78
+24,León,U,Hogares (empleo doméstico),8.0,107.62,7.43
+25,Lleida,A,Agricultura y pesca,2906.52,12985.29,22.38
+25,Lleida,B,Ind. extractivas,40.38,226.71,17.81
+25,Lleida,C,Industria manufacturera,8653.05,29604.0,29.23
+25,Lleida,D,Energía,30.86,583.43,5.29
+25,Lleida,E,Agua y residuos,335.52,1691.67,19.83
+25,Lleida,F,Construcción,6327.29,17591.24,35.97
+25,Lleida,G,Comercio,7109.67,30042.81,23.67
+25,Lleida,H,Transporte y almacenamiento,5227.9,13208.29,39.58
+25,Lleida,I,Hostelería,5066.9,13798.33,36.72
+25,Lleida,J,Edición y medios,33.0,615.38,5.36
+25,Lleida,K,Telecom. e informática,260.05,2468.57,10.53
+25,Lleida,L,Finanzas y seguros,79.1,2578.67,3.07
+25,Lleida,M,Inmobiliarias,133.48,1420.38,9.4
+25,Lleida,N,Act. profesionales y técnicas,817.38,8527.05,9.59
+25,Lleida,O,Act. administrativas,4679.14,11045.71,42.36
+25,Lleida,P,Administración pública,557.48,15397.24,3.62
+25,Lleida,Q,Educación,580.52,13925.05,4.17
+25,Lleida,R,Sanidad y servicios sociales,2812.33,21282.71,13.21
+25,Lleida,S,Arte y ocio,398.52,3516.1,11.33
+25,Lleida,T,Otros servicios,1665.0,8313.24,20.03
+25,Lleida,U,Hogares (empleo doméstico),13.81,85.19,16.21
+26,"Rioja, La",A,Agricultura y pesca,581.38,4422.1,13.15
+26,"Rioja, La",B,Ind. extractivas,11.0,118.24,9.3
+26,"Rioja, La",C,Industria manufacturera,3450.81,24895.62,13.86
+26,"Rioja, La",D,Energía,5.1,194.86,2.62
+26,"Rioja, La",E,Agua y residuos,167.24,1176.14,14.22
+26,"Rioja, La",F,Construcción,2830.48,9397.86,30.12
+26,"Rioja, La",G,Comercio,2436.43,18042.24,13.5
+26,"Rioja, La",H,Transporte y almacenamiento,1767.05,5764.81,30.65
+26,"Rioja, La",I,Hostelería,3749.71,11248.29,33.34
+26,"Rioja, La",J,Edición y medios,15.67,418.14,3.75
+26,"Rioja, La",K,Telecom. e informática,163.0,1885.0,8.65
+26,"Rioja, La",L,Finanzas y seguros,46.86,1876.76,2.5
+26,"Rioja, La",M,Inmobiliarias,54.81,792.76,6.91
+26,"Rioja, La",N,Act. profesionales y técnicas,239.38,5320.24,4.5
+26,"Rioja, La",O,Act. administrativas,2038.57,8346.24,24.43
+26,"Rioja, La",P,Administración pública,113.29,7850.67,1.44
+26,"Rioja, La",Q,Educación,524.05,14533.95,3.61
+26,"Rioja, La",R,Sanidad y servicios sociales,1587.24,15259.76,10.4
+26,"Rioja, La",S,Arte y ocio,276.81,2692.43,10.28
+26,"Rioja, La",T,Otros servicios,936.48,5227.67,17.91
+26,"Rioja, La",U,Hogares (empleo doméstico),10.0,52.0,19.23
+27,Lugo,A,Agricultura y pesca,630.62,10516.38,6.0
+27,Lugo,B,Ind. extractivas,24.0,368.71,6.51
+27,Lugo,C,Industria manufacturera,1006.86,12371.76,8.14
+27,Lugo,D,Energía,5.95,206.95,2.88
+27,Lugo,E,Agua y residuos,36.19,699.9,5.17
+27,Lugo,F,Construcción,1473.9,9223.19,15.98
+27,Lugo,G,Comercio,1758.24,18867.9,9.32
+27,Lugo,H,Transporte y almacenamiento,978.33,7112.29,13.76
+27,Lugo,I,Hostelería,2791.0,10050.29,27.77
+27,Lugo,J,Edición y medios,15.0,371.81,4.03
+27,Lugo,K,Telecom. e informática,63.14,826.71,7.64
+27,Lugo,L,Finanzas y seguros,27.0,1739.57,1.55
+27,Lugo,M,Inmobiliarias,19.43,546.76,3.55
+27,Lugo,N,Act. profesionales y técnicas,154.52,5238.33,2.95
+27,Lugo,O,Act. administrativas,964.95,6110.76,15.79
+27,Lugo,P,Administración pública,166.71,9745.38,1.71
+27,Lugo,Q,Educación,194.95,6808.0,2.86
+27,Lugo,R,Sanidad y servicios sociales,994.95,15454.86,6.44
+27,Lugo,S,Arte y ocio,162.14,1908.62,8.5
+27,Lugo,T,Otros servicios,463.71,5338.9,8.69
+27,Lugo,U,Hogares (empleo doméstico),4.0,21.0,19.05
+28,Madrid,A,Agricultura y pesca,867.62,5653.76,15.35
+28,Madrid,B,Ind. extractivas,155.05,1327.05,11.68
+28,Madrid,C,Industria manufacturera,30365.33,213683.71,14.21
+28,Madrid,D,Energía,882.33,12375.9,7.13
+28,Madrid,E,Agua y residuos,2166.95,24812.1,8.73
+28,Madrid,F,Construcción,86905.71,234255.43,37.1
+28,Madrid,G,Comercio,101037.71,523799.05,19.29
+28,Madrid,H,Transporte y almacenamiento,51156.19,246991.05,20.71
+28,Madrid,I,Hostelería,100896.29,258311.33,39.06
+28,Madrid,J,Edición y medios,4512.52,54599.19,8.26
+28,Madrid,K,Telecom. e informática,37128.05,266629.48,13.92
+28,Madrid,L,Finanzas y seguros,12927.05,142384.57,9.08
+28,Madrid,M,Inmobiliarias,8480.76,58477.05,14.5
+28,Madrid,N,Act. profesionales y técnicas,44678.81,387024.67,11.54
+28,Madrid,O,Act. administrativas,87559.67,385050.33,22.74
+28,Madrid,P,Administración pública,2762.33,270371.43,1.02
+28,Madrid,Q,Educación,22077.38,266654.9,8.28
+28,Madrid,R,Sanidad y servicios sociales,34754.57,327387.76,10.62
+28,Madrid,S,Arte y ocio,10623.71,80474.67,13.2
+28,Madrid,T,Otros servicios,28755.67,127057.95,22.63
+28,Madrid,U,Hogares (empleo doméstico),1499.05,12965.14,11.56
+29,Málaga,A,Agricultura y pesca,788.86,6456.9,12.22
+29,Málaga,B,Ind. extractivas,13.81,444.14,3.11
+29,Málaga,C,Industria manufacturera,4309.19,31271.05,13.78
+29,Málaga,D,Energía,87.71,774.14,11.33
+29,Málaga,E,Agua y residuos,118.76,6922.24,1.72
+29,Málaga,F,Construcción,17677.0,68872.76,25.67
+29,Málaga,G,Comercio,17834.29,119606.1,14.91
+29,Málaga,H,Transporte y almacenamiento,6264.05,37578.38,16.67
+29,Málaga,I,Hostelería,33364.14,103441.76,32.25
+29,Málaga,J,Edición y medios,570.57,3519.86,16.21
+29,Málaga,K,Telecom. e informática,6969.38,21153.19,32.95
+29,Málaga,L,Finanzas y seguros,1083.38,11269.71,9.61
+29,Málaga,M,Inmobiliarias,6968.62,18633.24,37.4
+29,Málaga,N,Act. profesionales y técnicas,7928.86,43890.14,18.07
+29,Málaga,O,Act. administrativas,13574.48,67824.05,20.01
+29,Málaga,P,Administración pública,305.71,31206.0,0.98
+29,Málaga,Q,Educación,4019.43,43704.86,9.2
+29,Málaga,R,Sanidad y servicios sociales,5939.95,72374.81,8.21
+29,Málaga,S,Arte y ocio,2542.48,16800.95,15.13
+29,Málaga,T,Otros servicios,7102.38,32100.33,22.13
+29,Málaga,U,Hogares (empleo doméstico),374.1,3358.86,11.14
+30,Murcia,A,Agricultura y pesca,1881.33,13906.19,13.53
+30,Murcia,B,Ind. extractivas,35.33,703.81,5.02
+30,Murcia,C,Industria manufacturera,9860.19,86204.86,11.44
+30,Murcia,D,Energía,18.95,666.19,2.84
+30,Murcia,E,Agua y residuos,179.05,5722.52,3.13
+30,Murcia,F,Construcción,10590.86,47964.1,22.08
+30,Murcia,G,Comercio,12937.19,107423.43,12.04
+30,Murcia,H,Transporte y almacenamiento,7991.05,38159.0,20.94
+30,Murcia,I,Hostelería,12584.43,49106.1,25.63
+30,Murcia,J,Edición y medios,69.14,1807.38,3.83
+30,Murcia,K,Telecom. e informática,716.9,9114.48,7.87
+30,Murcia,L,Finanzas y seguros,222.0,7804.86,2.84
+30,Murcia,M,Inmobiliarias,834.1,5455.95,15.29
+30,Murcia,N,Act. profesionales y técnicas,1432.48,27893.86,5.14
+30,Murcia,O,Act. administrativas,5438.9,36901.9,14.74
+30,Murcia,P,Administración pública,332.33,26322.81,1.26
+30,Murcia,Q,Educación,1576.24,43820.67,3.6
+30,Murcia,R,Sanidad y servicios sociales,2342.43,66068.48,3.55
+30,Murcia,S,Arte y ocio,1022.48,12015.33,8.51
+30,Murcia,T,Otros servicios,3248.24,24480.67,13.27
+30,Murcia,U,Hogares (empleo doméstico),68.0,501.05,13.57
+31,Navarra,A,Agricultura y pesca,1000.05,6763.86,14.79
+31,Navarra,B,Ind. extractivas,21.0,300.19,7.0
+31,Navarra,C,Industria manufacturera,7997.71,72945.24,10.96
+31,Navarra,D,Energía,6.62,721.24,0.92
+31,Navarra,E,Agua y residuos,268.9,2940.43,9.14
+31,Navarra,F,Construcción,5900.19,19558.86,30.17
+31,Navarra,G,Comercio,4855.38,33327.43,14.57
+31,Navarra,H,Transporte y almacenamiento,3231.48,14097.05,22.92
+31,Navarra,I,Hostelería,5484.71,20135.62,27.24
+31,Navarra,J,Edición y medios,43.33,1443.29,3.0
+31,Navarra,K,Telecom. e informática,275.05,3135.76,8.77
+31,Navarra,L,Finanzas y seguros,72.67,4128.57,1.76
+31,Navarra,M,Inmobiliarias,78.48,1715.67,4.57
+31,Navarra,N,Act. profesionales y técnicas,877.95,17649.48,4.97
+31,Navarra,O,Act. administrativas,5981.52,20870.43,28.66
+31,Navarra,P,Administración pública,342.33,14455.38,2.37
+31,Navarra,Q,Educación,960.48,25618.14,3.75
+31,Navarra,R,Sanidad y servicios sociales,2466.19,36276.52,6.8
+31,Navarra,S,Arte y ocio,645.48,7641.1,8.45
+31,Navarra,T,Otros servicios,1751.81,11620.9,15.07
+31,Navarra,U,Hogares (empleo doméstico),17.43,240.14,7.26
+32,Ourense,A,Agricultura y pesca,487.76,4220.52,11.56
+32,Ourense,B,Ind. extractivas,83.33,577.95,14.42
+32,Ourense,C,Industria manufacturera,1775.62,14200.0,12.5
+32,Ourense,D,Energía,2.0,290.48,0.69
+32,Ourense,E,Agua y residuos,13.0,686.71,1.89
+32,Ourense,F,Construcción,1320.9,8715.71,15.16
+32,Ourense,G,Comercio,1490.38,15519.24,9.6
+32,Ourense,H,Transporte y almacenamiento,918.14,5622.57,16.33
+32,Ourense,I,Hostelería,2103.05,8212.9,25.61
+32,Ourense,J,Edición y medios,20.71,376.0,5.51
+32,Ourense,K,Telecom. e informática,61.86,1029.81,6.01
+32,Ourense,L,Finanzas y seguros,35.29,1493.9,2.36
+32,Ourense,M,Inmobiliarias,27.57,545.19,5.06
+32,Ourense,N,Act. profesionales y técnicas,142.0,4220.71,3.36
+32,Ourense,O,Act. administrativas,825.14,5220.48,15.81
+32,Ourense,P,Administración pública,124.14,8590.1,1.45
+32,Ourense,Q,Educación,218.9,6667.43,3.28
+32,Ourense,R,Sanidad y servicios sociales,1140.62,15404.71,7.4
+32,Ourense,S,Arte y ocio,142.95,1544.57,9.26
+32,Ourense,T,Otros servicios,513.14,5018.38,10.23
+32,Ourense,U,Hogares (empleo doméstico),1.0,17.0,5.88
+33,Asturias,A,Agricultura y pesca,285.9,7914.67,3.61
+33,Asturias,B,Ind. extractivas,49.1,895.0,5.49
+33,Asturias,C,Industria manufacturera,2062.24,44244.43,4.66
+33,Asturias,D,Energía,12.52,961.81,1.3
+33,Asturias,E,Agua y residuos,159.71,3157.1,5.06
+33,Asturias,F,Construcción,4851.33,28556.1,16.99
+33,Asturias,G,Comercio,4435.67,58243.48,7.62
+33,Asturias,H,Transporte y almacenamiento,2424.33,19967.48,12.14
+33,Asturias,I,Hostelería,8002.62,36044.1,22.2
+33,Asturias,J,Edición y medios,84.24,1711.24,4.92
+33,Asturias,K,Telecom. e informática,1058.19,9758.62,10.84
+33,Asturias,L,Finanzas y seguros,95.81,5949.19,1.61
+33,Asturias,M,Inmobiliarias,156.05,3003.33,5.2
+33,Asturias,N,Act. profesionales y técnicas,1129.81,22513.24,5.02
+33,Asturias,O,Act. administrativas,2651.76,28739.81,9.23
+33,Asturias,P,Administración pública,298.38,21754.81,1.37
+33,Asturias,Q,Educación,932.57,25225.62,3.7
+33,Asturias,R,Sanidad y servicios sociales,2414.33,50329.76,4.8
+33,Asturias,S,Arte y ocio,586.9,8460.43,6.94
+33,Asturias,T,Otros servicios,1370.14,15228.67,9.0
+33,Asturias,U,Hogares (empleo doméstico),26.29,532.48,4.94
+34,Palencia,A,Agricultura y pesca,190.38,3645.1,5.22
+34,Palencia,B,Ind. extractivas,2.0,95.0,2.11
+34,Palencia,C,Industria manufacturera,928.24,12857.1,7.22
+34,Palencia,D,Energía,7.0,198.33,3.53
+34,Palencia,E,Agua y residuos,14.05,555.0,2.53
+34,Palencia,F,Construcción,684.81,3904.81,17.54
+34,Palencia,G,Comercio,734.14,7999.29,9.18
+34,Palencia,H,Transporte y almacenamiento,594.24,3091.33,19.22
+34,Palencia,I,Hostelería,1163.24,4438.33,26.21
+34,Palencia,J,Edición y medios,2.43,151.24,1.61
+34,Palencia,K,Telecom. e informática,24.81,373.62,6.64
+34,Palencia,L,Finanzas y seguros,22.62,752.71,3.01
+34,Palencia,M,Inmobiliarias,12.52,257.71,4.86
+34,Palencia,N,Act. profesionales y técnicas,81.48,1964.0,4.15
+34,Palencia,O,Act. administrativas,995.48,5086.33,19.57
+34,Palencia,P,Administración pública,189.29,4300.05,4.4
+34,Palencia,Q,Educación,90.0,3874.29,2.32
+34,Palencia,R,Sanidad y servicios sociales,797.05,9163.05,8.7
+34,Palencia,S,Arte y ocio,71.0,743.48,9.55
+34,Palencia,T,Otros servicios,370.9,2788.67,13.3
+34,Palencia,U,Hogares (empleo doméstico),0.0,37.0,0.0
+35,"Palmas, Las",A,Agricultura y pesca,243.0,2682.67,9.06
+35,"Palmas, Las",B,Ind. extractivas,7.0,94.38,7.42
+35,"Palmas, Las",C,Industria manufacturera,2308.76,18190.71,12.69
+35,"Palmas, Las",D,Energía,28.9,809.0,3.57
+35,"Palmas, Las",E,Agua y residuos,222.71,5239.29,4.25
+35,"Palmas, Las",F,Construcción,7076.95,32392.76,21.85
+35,"Palmas, Las",G,Comercio,11775.48,86932.95,13.55
+35,"Palmas, Las",H,Transporte y almacenamiento,2564.19,31710.95,8.09
+35,"Palmas, Las",I,Hostelería,33571.95,100840.38,33.29
+35,"Palmas, Las",J,Edición y medios,313.71,3033.62,10.34
+35,"Palmas, Las",K,Telecom. e informática,946.43,4707.67,20.1
+35,"Palmas, Las",L,Finanzas y seguros,217.62,4754.86,4.58
+35,"Palmas, Las",M,Inmobiliarias,1417.1,6398.86,22.15
+35,"Palmas, Las",N,Act. profesionales y técnicas,2272.95,20657.48,11.0
+35,"Palmas, Las",O,Act. administrativas,7091.19,42264.33,16.78
+35,"Palmas, Las",P,Administración pública,337.95,22917.0,1.47
+35,"Palmas, Las",Q,Educación,2020.86,31577.57,6.4
+35,"Palmas, Las",R,Sanidad y servicios sociales,2898.52,55115.38,5.26
+35,"Palmas, Las",S,Arte y ocio,2338.19,12890.9,18.14
+35,"Palmas, Las",T,Otros servicios,3754.48,21401.14,17.54
+35,"Palmas, Las",U,Hogares (empleo doméstico),76.71,895.67,8.56
+36,Pontevedra,A,Agricultura y pesca,368.0,5505.76,6.68
+36,Pontevedra,B,Ind. extractivas,48.1,492.1,9.77
+36,Pontevedra,C,Industria manufacturera,3375.57,60866.1,5.55
+36,Pontevedra,D,Energía,7.38,331.33,2.23
+36,Pontevedra,E,Agua y residuos,64.0,2364.9,2.71
+36,Pontevedra,F,Construcción,3192.9,27688.71,11.53
+36,Pontevedra,G,Comercio,3761.57,60288.14,6.24
+36,Pontevedra,H,Transporte y almacenamiento,2324.43,20185.33,11.52
+36,Pontevedra,I,Hostelería,5292.14,29535.29,17.92
+36,Pontevedra,J,Edición y medios,41.0,1373.24,2.99
+36,Pontevedra,K,Telecom. e informática,396.52,6036.86,6.57
+36,Pontevedra,L,Finanzas y seguros,110.81,6269.29,1.77
+36,Pontevedra,M,Inmobiliarias,98.52,2593.71,3.8
+36,Pontevedra,N,Act. profesionales y técnicas,918.95,21308.1,4.31
+36,Pontevedra,O,Act. administrativas,2680.19,24856.67,10.78
+36,Pontevedra,P,Administración pública,166.48,16491.05,1.01
+36,Pontevedra,Q,Educación,794.1,24162.95,3.29
+36,Pontevedra,R,Sanidad y servicios sociales,1745.76,38424.24,4.54
+36,Pontevedra,S,Arte y ocio,368.62,6901.43,5.34
+36,Pontevedra,T,Otros servicios,1118.29,15944.48,7.01
+36,Pontevedra,U,Hogares (empleo doméstico),7.0,130.38,5.37
+37,Salamanca,A,Agricultura y pesca,186.38,5980.48,3.12
+37,Salamanca,B,Ind. extractivas,36.81,248.86,14.79
+37,Salamanca,C,Industria manufacturera,1256.33,12769.48,9.84
+37,Salamanca,D,Energía,8.95,401.81,2.23
+37,Salamanca,E,Agua y residuos,45.33,1088.52,4.16
+37,Salamanca,F,Construcción,1270.24,9342.1,13.6
+37,Salamanca,G,Comercio,1253.14,18165.71,6.9
+37,Salamanca,H,Transporte y almacenamiento,664.57,5095.86,13.04
+37,Salamanca,I,Hostelería,2442.76,11337.14,21.55
+37,Salamanca,J,Edición y medios,21.71,390.67,5.56
+37,Salamanca,K,Telecom. e informática,181.9,2819.05,6.45
+37,Salamanca,L,Finanzas y seguros,48.38,1839.19,2.63
+37,Salamanca,M,Inmobiliarias,43.86,731.29,6.0
+37,Salamanca,N,Act. profesionales y técnicas,420.86,6344.76,6.63
+37,Salamanca,O,Act. administrativas,938.57,8179.9,11.47
+37,Salamanca,P,Administración pública,237.43,8058.95,2.95
+37,Salamanca,Q,Educación,358.9,10854.62,3.31
+37,Salamanca,R,Sanidad y servicios sociales,1150.38,19266.71,5.97
+37,Salamanca,S,Arte y ocio,181.81,2622.76,6.93
+37,Salamanca,T,Otros servicios,512.0,5073.95,10.09
+37,Salamanca,U,Hogares (empleo doméstico),17.05,104.0,16.39
+38,Santa Cruz de Tenerife,A,Agricultura y pesca,387.38,5155.29,7.51
+38,Santa Cruz de Tenerife,B,Ind. extractivas,7.0,161.76,4.33
+38,Santa Cruz de Tenerife,C,Industria manufacturera,1918.9,14665.67,13.08
+38,Santa Cruz de Tenerife,D,Energía,17.71,577.33,3.07
+38,Santa Cruz de Tenerife,E,Agua y residuos,144.1,4806.81,3.0
+38,Santa Cruz de Tenerife,F,Construcción,5711.1,31891.9,17.91
+38,Santa Cruz de Tenerife,G,Comercio,10239.86,75642.05,13.54
+38,Santa Cruz de Tenerife,H,Transporte y almacenamiento,2468.48,24645.0,10.02
+38,Santa Cruz de Tenerife,I,Hostelería,25839.33,79386.0,32.55
+38,Santa Cruz de Tenerife,J,Edición y medios,516.0,3465.57,14.89
+38,Santa Cruz de Tenerife,K,Telecom. e informática,1538.14,5569.52,27.62
+38,Santa Cruz de Tenerife,L,Finanzas y seguros,291.76,4659.0,6.26
+38,Santa Cruz de Tenerife,M,Inmobiliarias,1812.05,6452.57,28.08
+38,Santa Cruz de Tenerife,N,Act. profesionales y técnicas,2497.1,20540.19,12.16
+38,Santa Cruz de Tenerife,O,Act. administrativas,6746.1,37373.14,18.05
+38,Santa Cruz de Tenerife,P,Administración pública,475.86,27278.43,1.74
+38,Santa Cruz de Tenerife,Q,Educación,1794.24,30263.05,5.93
+38,Santa Cruz de Tenerife,R,Sanidad y servicios sociales,3164.86,53010.1,5.97
+38,Santa Cruz de Tenerife,S,Arte y ocio,2075.52,11657.76,17.8
+38,Santa Cruz de Tenerife,T,Otros servicios,3898.1,20838.19,18.71
+38,Santa Cruz de Tenerife,U,Hogares (empleo doméstico),110.24,857.29,12.86
+39,Cantabria,A,Agricultura y pesca,116.86,4288.14,2.73
+39,Cantabria,B,Ind. extractivas,5.33,312.1,1.71
+39,Cantabria,C,Industria manufacturera,1698.1,29580.52,5.74
+39,Cantabria,D,Energía,8.0,562.48,1.42
+39,Cantabria,E,Agua y residuos,77.43,2376.71,3.26
+39,Cantabria,F,Construcción,3513.38,18043.1,19.47
+39,Cantabria,G,Comercio,2624.43,32821.71,8.0
+39,Cantabria,H,Transporte y almacenamiento,2013.9,11950.19,16.85
+39,Cantabria,I,Hostelería,5477.29,22508.57,24.33
+39,Cantabria,J,Edición y medios,37.43,736.24,5.08
+39,Cantabria,K,Telecom. e informática,440.05,4357.19,10.1
+39,Cantabria,L,Finanzas y seguros,71.24,2979.24,2.39
+39,Cantabria,M,Inmobiliarias,97.29,1859.9,5.23
+39,Cantabria,N,Act. profesionales y técnicas,695.24,11465.52,6.06
+39,Cantabria,O,Act. administrativas,1919.67,16795.52,11.43
+39,Cantabria,P,Administración pública,152.76,13457.57,1.14
+39,Cantabria,Q,Educación,650.19,18270.38,3.56
+39,Cantabria,R,Sanidad y servicios sociales,1377.57,27288.9,5.05
+39,Cantabria,S,Arte y ocio,321.67,4761.48,6.76
+39,Cantabria,T,Otros servicios,1058.05,10046.05,10.53
+39,Cantabria,U,Hogares (empleo doméstico),29.14,398.38,7.31
+40,Segovia,A,Agricultura y pesca,999.43,4983.52,20.05
+40,Segovia,B,Ind. extractivas,62.05,330.76,18.76
+40,Segovia,C,Industria manufacturera,1748.0,8691.81,20.11
+40,Segovia,D,Energía,3.0,93.33,3.21
+40,Segovia,E,Agua y residuos,107.05,565.95,18.92
+40,Segovia,F,Construcción,1286.71,5015.57,25.65
+40,Segovia,G,Comercio,1649.24,8558.1,19.27
+40,Segovia,H,Transporte y almacenamiento,699.48,3128.0,22.36
+40,Segovia,I,Hostelería,2072.29,6474.14,32.01
+40,Segovia,J,Edición y medios,12.76,224.52,5.68
+40,Segovia,K,Telecom. e informática,40.9,372.38,10.98
+40,Segovia,L,Finanzas y seguros,19.48,809.71,2.41
+40,Segovia,M,Inmobiliarias,34.33,393.14,8.73
+40,Segovia,N,Act. profesionales y técnicas,118.19,2097.1,5.64
+40,Segovia,O,Act. administrativas,1350.57,4211.43,32.07
+40,Segovia,P,Administración pública,152.71,5328.33,2.87
+40,Segovia,Q,Educación,151.57,4354.05,3.48
+40,Segovia,R,Sanidad y servicios sociales,705.95,7391.29,9.55
+40,Segovia,S,Arte y ocio,118.67,1084.9,10.94
+40,Segovia,T,Otros servicios,438.86,2618.29,16.76
+40,Segovia,U,Hogares (empleo doméstico),6.0,52.29,11.47
+41,Sevilla,A,Agricultura y pesca,917.62,11420.05,8.04
+41,Sevilla,B,Ind. extractivas,10.14,575.81,1.76
+41,Sevilla,C,Industria manufacturera,3611.52,69753.52,5.18
+41,Sevilla,D,Energía,35.57,1836.29,1.94
+41,Sevilla,E,Agua y residuos,184.05,7500.86,2.45
+41,Sevilla,F,Construcción,5687.43,56761.48,10.02
+41,Sevilla,G,Comercio,8299.33,123505.33,6.72
+41,Sevilla,H,Transporte y almacenamiento,4850.71,44384.86,10.93
+41,Sevilla,I,Hostelería,12847.24,69648.19,18.45
+41,Sevilla,J,Edición y medios,135.24,4974.43,2.72
+41,Sevilla,K,Telecom. e informática,1336.76,27293.19,4.9
+41,Sevilla,L,Finanzas y seguros,233.1,14000.0,1.66
+41,Sevilla,M,Inmobiliarias,472.67,8179.95,5.78
+41,Sevilla,N,Act. profesionales y técnicas,2170.0,49112.67,4.42
+41,Sevilla,O,Act. administrativas,5760.29,69384.0,8.3
+41,Sevilla,P,Administración pública,339.62,50185.14,0.68
+41,Sevilla,Q,Educación,1974.48,55442.38,3.56
+41,Sevilla,R,Sanidad y servicios sociales,3639.43,82710.9,4.4
+41,Sevilla,S,Arte y ocio,1080.43,15945.95,6.78
+41,Sevilla,T,Otros servicios,2226.29,30931.24,7.2
+41,Sevilla,U,Hogares (empleo doméstico),26.38,445.38,5.92
+42,Soria,A,Agricultura y pesca,363.86,2921.19,12.46
+42,Soria,B,Ind. extractivas,25.0,105.76,23.64
+42,Soria,C,Industria manufacturera,1004.57,7652.81,13.13
+42,Soria,D,Energía,4.0,141.9,2.82
+42,Soria,E,Agua y residuos,36.86,244.71,15.06
+42,Soria,F,Construcción,823.48,3023.33,27.24
+42,Soria,G,Comercio,672.33,4021.57,16.72
+42,Soria,H,Transporte y almacenamiento,600.19,2162.62,27.75
+42,Soria,I,Hostelería,1101.1,3343.86,32.93
+42,Soria,J,Edición y medios,6.33,120.9,5.24
+42,Soria,K,Telecom. e informática,12.0,168.24,7.13
+42,Soria,L,Finanzas y seguros,11.0,561.86,1.96
+42,Soria,M,Inmobiliarias,27.48,174.38,15.76
+42,Soria,N,Act. profesionales y técnicas,74.05,1313.48,5.64
+42,Soria,O,Act. administrativas,576.81,1953.95,29.52
+42,Soria,P,Administración pública,136.0,3352.9,4.06
+42,Soria,Q,Educación,48.52,2920.43,1.66
+42,Soria,R,Sanidad y servicios sociales,573.48,5292.62,10.84
+42,Soria,S,Arte y ocio,40.24,567.29,7.09
+42,Soria,T,Otros servicios,196.43,1604.29,12.24
+42,Soria,U,Hogares (empleo doméstico),5.0,25.0,20.0
+43,Tarragona,A,Agricultura y pesca,1061.43,6372.43,16.66
+43,Tarragona,B,Ind. extractivas,48.05,382.76,12.55
+43,Tarragona,C,Industria manufacturera,6805.86,46652.24,14.59
+43,Tarragona,D,Energía,35.14,1182.43,2.97
+43,Tarragona,E,Agua y residuos,420.71,3737.81,11.26
+43,Tarragona,F,Construcción,8272.14,28261.62,29.27
+43,Tarragona,G,Comercio,9717.62,48557.0,20.01
+43,Tarragona,H,Transporte y almacenamiento,4665.81,19501.24,23.93
+43,Tarragona,I,Hostelería,12331.62,32968.29,37.4
+43,Tarragona,J,Edición y medios,94.76,1170.71,8.09
+43,Tarragona,K,Telecom. e informática,917.9,3978.76,23.07
+43,Tarragona,L,Finanzas y seguros,136.43,3838.71,3.55
+43,Tarragona,M,Inmobiliarias,588.76,3706.76,15.88
+43,Tarragona,N,Act. profesionales y técnicas,1965.1,17747.67,11.07
+43,Tarragona,O,Act. administrativas,7062.52,26476.29,26.67
+43,Tarragona,P,Administración pública,460.81,23071.57,2.0
+43,Tarragona,Q,Educación,1339.76,29358.57,4.56
+43,Tarragona,R,Sanidad y servicios sociales,3617.1,35571.33,10.17
+43,Tarragona,S,Arte y ocio,940.48,7479.19,12.57
+43,Tarragona,T,Otros servicios,3007.57,13886.95,21.66
+43,Tarragona,U,Hogares (empleo doméstico),77.0,365.81,21.05
+44,Teruel,A,Agricultura y pesca,871.62,5388.71,16.17
+44,Teruel,B,Ind. extractivas,71.29,373.24,19.1
+44,Teruel,C,Industria manufacturera,1921.71,9596.0,20.03
+44,Teruel,D,Energía,3.0,151.0,1.99
+44,Teruel,E,Agua y residuos,92.1,563.05,16.36
+44,Teruel,F,Construcción,1445.33,4987.52,28.98
+44,Teruel,G,Comercio,839.0,5868.52,14.3
+44,Teruel,H,Transporte y almacenamiento,700.76,2367.43,29.6
+44,Teruel,I,Hostelería,1788.38,5066.76,35.3
+44,Teruel,J,Edición y medios,6.14,140.76,4.36
+44,Teruel,K,Telecom. e informática,19.29,236.14,8.17
+44,Teruel,L,Finanzas y seguros,16.0,747.48,2.14
+44,Teruel,M,Inmobiliarias,11.0,184.29,5.97
+44,Teruel,N,Act. profesionales y técnicas,91.95,1683.9,5.46
+44,Teruel,O,Act. administrativas,855.05,2694.19,31.74
+44,Teruel,P,Administración pública,177.33,4958.81,3.58
+44,Teruel,Q,Educación,81.0,3513.76,2.31
+44,Teruel,R,Sanidad y servicios sociales,560.9,6881.19,8.15
+44,Teruel,S,Arte y ocio,86.48,820.0,10.55
+44,Teruel,T,Otros servicios,290.95,2387.24,12.19
+44,Teruel,U,Hogares (empleo doméstico),0.0,7.0,0.0
+45,Toledo,A,Agricultura y pesca,1120.81,9169.24,12.22
+45,Toledo,B,Ind. extractivas,73.86,472.52,15.63
+45,Toledo,C,Industria manufacturera,5344.24,46348.86,11.53
+45,Toledo,D,Energía,25.86,781.62,3.31
+45,Toledo,E,Agua y residuos,143.9,2063.57,6.97
+45,Toledo,F,Construcción,6788.52,25214.76,26.92
+45,Toledo,G,Comercio,6444.33,40685.71,15.84
+45,Toledo,H,Transporte y almacenamiento,4173.14,22578.9,18.48
+45,Toledo,I,Hostelería,4876.48,17951.1,27.17
+45,Toledo,J,Edición y medios,30.1,1184.14,2.54
+45,Toledo,K,Telecom. e informática,190.0,1988.71,9.55
+45,Toledo,L,Finanzas y seguros,69.38,3637.38,1.91
+45,Toledo,M,Inmobiliarias,187.9,1683.14,11.16
+45,Toledo,N,Act. profesionales y técnicas,383.29,7939.1,4.83
+45,Toledo,O,Act. administrativas,4017.67,19105.1,21.03
+45,Toledo,P,Administración pública,708.67,21231.1,3.34
+45,Toledo,Q,Educación,392.33,15306.19,2.56
+45,Toledo,R,Sanidad y servicios sociales,1327.76,26015.48,5.1
+45,Toledo,S,Arte y ocio,415.05,5094.62,8.15
+45,Toledo,T,Otros servicios,1606.9,11262.86,14.27
+45,Toledo,U,Hogares (empleo doméstico),9.29,125.81,7.38
+46,Valencia/València,A,Agricultura y pesca,1323.48,10319.38,12.83
+46,Valencia/València,B,Ind. extractivas,64.48,707.9,9.11
+46,Valencia/València,C,Industria manufacturera,18884.29,156600.24,12.06
+46,Valencia/València,D,Energía,180.57,2557.95,7.06
+46,Valencia/València,E,Agua y residuos,1065.05,11579.29,9.2
+46,Valencia/València,F,Construcción,25359.0,87961.05,28.83
+46,Valencia/València,G,Comercio,35634.19,215485.81,16.54
+46,Valencia/València,H,Transporte y almacenamiento,15391.19,72304.05,21.29
+46,Valencia/València,I,Hostelería,36568.81,96961.81,37.71
+46,Valencia/València,J,Edición y medios,702.95,6435.67,10.92
+46,Valencia/València,K,Telecom. e informática,9450.05,34714.52,27.22
+46,Valencia/València,L,Finanzas y seguros,1271.95,18993.81,6.7
+46,Valencia/València,M,Inmobiliarias,2353.29,14517.76,16.21
+46,Valencia/València,N,Act. profesionales y técnicas,10511.67,75427.48,13.94
+46,Valencia/València,O,Act. administrativas,21324.14,89567.1,23.81
+46,Valencia/València,P,Administración pública,738.33,52068.14,1.42
+46,Valencia/València,Q,Educación,6449.9,89032.52,7.24
+46,Valencia/València,R,Sanidad y servicios sociales,7576.38,111485.48,6.8
+46,Valencia/València,S,Arte y ocio,3772.19,27056.1,13.94
+46,Valencia/València,T,Otros servicios,9566.33,45364.52,21.09
+46,Valencia/València,U,Hogares (empleo doméstico),96.57,1041.57,9.27
+47,Valladolid,A,Agricultura y pesca,1322.9,7348.14,18.0
+47,Valladolid,B,Ind. extractivas,6.0,68.81,8.72
+47,Valladolid,C,Industria manufacturera,2848.38,35037.67,8.13
+47,Valladolid,D,Energía,7.48,410.86,1.82
+47,Valladolid,E,Agua y residuos,66.62,1163.14,5.73
+47,Valladolid,F,Construcción,3091.0,15135.19,20.42
+47,Valladolid,G,Comercio,2765.14,30702.0,9.01
+47,Valladolid,H,Transporte y almacenamiento,1823.05,10556.9,17.27
+47,Valladolid,I,Hostelería,3833.71,16331.67,23.47
+47,Valladolid,J,Edición y medios,17.1,991.1,1.73
+47,Valladolid,K,Telecom. e informática,224.62,4471.76,5.02
+47,Valladolid,L,Finanzas y seguros,77.62,3703.9,2.1
+47,Valladolid,M,Inmobiliarias,75.19,1474.76,5.1
+47,Valladolid,N,Act. profesionales y técnicas,639.95,13232.71,4.84
+47,Valladolid,O,Act. administrativas,2199.71,19836.71,11.09
+47,Valladolid,P,Administración pública,151.33,13877.52,1.09
+47,Valladolid,Q,Educación,639.24,16889.05,3.78
+47,Valladolid,R,Sanidad y servicios sociales,2003.57,28920.33,6.93
+47,Valladolid,S,Arte y ocio,310.14,4950.52,6.26
+47,Valladolid,T,Otros servicios,912.14,7969.48,11.45
+47,Valladolid,U,Hogares (empleo doméstico),9.19,127.71,7.2
+48,Bizkaia,A,Agricultura y pesca,495.86,2174.29,22.81
+48,Bizkaia,B,Ind. extractivas,39.81,385.0,10.34
+48,Bizkaia,C,Industria manufacturera,5396.62,69200.81,7.8
+48,Bizkaia,D,Energía,25.19,1394.95,1.81
+48,Bizkaia,E,Agua y residuos,161.1,3947.86,4.08
+48,Bizkaia,F,Construcción,9321.38,35098.81,26.56
+48,Bizkaia,G,Comercio,8756.14,70032.76,12.5
+48,Bizkaia,H,Transporte y almacenamiento,3250.71,25406.86,12.79
+48,Bizkaia,I,Hostelería,11303.62,38089.48,29.68
+48,Bizkaia,J,Edición y medios,127.76,4167.24,3.07
+48,Bizkaia,K,Telecom. e informática,995.62,14712.14,6.77
+48,Bizkaia,L,Finanzas y seguros,199.95,10215.62,1.96
+48,Bizkaia,M,Inmobiliarias,195.48,3565.19,5.48
+48,Bizkaia,N,Act. profesionales y técnicas,1965.52,37017.33,5.31
+48,Bizkaia,O,Act. administrativas,5298.48,39680.67,13.35
+48,Bizkaia,P,Administración pública,105.62,22933.38,0.46
+48,Bizkaia,Q,Educación,1447.19,45274.24,3.2
+48,Bizkaia,R,Sanidad y servicios sociales,2549.62,59819.52,4.26
+48,Bizkaia,S,Arte y ocio,760.57,10689.05,7.12
+48,Bizkaia,T,Otros servicios,2953.38,19165.0,15.41
+48,Bizkaia,U,Hogares (empleo doméstico),62.57,669.95,9.34
+49,Zamora,A,Agricultura y pesca,266.52,5055.76,5.27
+49,Zamora,B,Ind. extractivas,12.19,134.62,9.06
+49,Zamora,C,Industria manufacturera,575.29,6488.43,8.87
+49,Zamora,D,Energía,2.0,172.86,1.16
+49,Zamora,E,Agua y residuos,21.19,471.86,4.49
+49,Zamora,F,Construcción,773.86,5121.9,15.11
+49,Zamora,G,Comercio,526.19,8575.52,6.14
+49,Zamora,H,Transporte y almacenamiento,301.24,2666.76,11.3
+49,Zamora,I,Hostelería,999.05,4815.24,20.75
+49,Zamora,J,Edición y medios,2.0,178.67,1.12
+49,Zamora,K,Telecom. e informática,13.81,186.43,7.41
+49,Zamora,L,Finanzas y seguros,9.0,832.86,1.08
+49,Zamora,M,Inmobiliarias,9.24,222.14,4.16
+49,Zamora,N,Act. profesionales y técnicas,69.14,2133.29,3.24
+49,Zamora,O,Act. administrativas,583.48,3559.62,16.39
+49,Zamora,P,Administración pública,64.19,4454.14,1.44
+49,Zamora,Q,Educación,57.86,3573.29,1.62
+49,Zamora,R,Sanidad y servicios sociales,745.95,9274.29,8.04
+49,Zamora,S,Arte y ocio,53.57,816.19,6.56
+49,Zamora,T,Otros servicios,223.67,2304.14,9.71
+49,Zamora,U,Hogares (empleo doméstico),15.76,71.57,22.02
+50,Zaragoza,A,Agricultura y pesca,1884.29,11287.19,16.69
+50,Zaragoza,B,Ind. extractivas,53.14,548.57,9.69
+50,Zaragoza,C,Industria manufacturera,12357.48,79485.1,15.55
+50,Zaragoza,D,Energía,49.14,896.1,5.48
+50,Zaragoza,E,Agua y residuos,413.05,4083.81,10.11
+50,Zaragoza,F,Construcción,10561.14,30496.14,34.63
+50,Zaragoza,G,Comercio,9359.0,63361.57,14.77
+50,Zaragoza,H,Transporte y almacenamiento,8569.81,33711.38,25.42
+50,Zaragoza,I,Hostelería,10709.81,29344.29,36.5
+50,Zaragoza,J,Edición y medios,116.71,2779.1,4.2
+50,Zaragoza,K,Telecom. e informática,740.14,10064.48,7.35
+50,Zaragoza,L,Finanzas y seguros,205.48,7803.24,2.63
+50,Zaragoza,M,Inmobiliarias,301.43,4002.86,7.53
+50,Zaragoza,N,Act. profesionales y técnicas,1663.14,22250.62,7.47
+50,Zaragoza,O,Act. administrativas,12235.43,40291.76,30.37
+50,Zaragoza,P,Administración pública,496.29,21427.19,2.32
+50,Zaragoza,Q,Educación,1474.86,32658.67,4.52
+50,Zaragoza,R,Sanidad y servicios sociales,3911.81,47147.62,8.3
+50,Zaragoza,S,Arte y ocio,825.71,8955.57,9.22
+50,Zaragoza,T,Otros servicios,3041.43,17489.05,17.39
+50,Zaragoza,U,Hogares (empleo doméstico),175.24,1054.38,16.62
+51,Ceuta,A,Agricultura y pesca,0.0,53.33,0.0
+51,Ceuta,B,Ind. extractivas,1.0,14.48,6.91
+51,Ceuta,C,Industria manufacturera,73.24,427.48,17.13
+51,Ceuta,D,Energía,0.0,77.0,0.0
+51,Ceuta,E,Agua y residuos,2.0,630.19,0.32
+51,Ceuta,F,Construcción,589.86,1809.1,32.61
+51,Ceuta,G,Comercio,442.05,3751.14,11.78
+51,Ceuta,H,Transporte y almacenamiento,43.67,1492.76,2.93
+51,Ceuta,I,Hostelería,488.71,2001.95,24.41
+51,Ceuta,J,Edición y medios,3.0,152.19,1.97
+51,Ceuta,K,Telecom. e informática,7.0,104.57,6.69
+51,Ceuta,L,Finanzas y seguros,1.0,124.86,0.8
+51,Ceuta,M,Inmobiliarias,4.67,74.67,6.25
+51,Ceuta,N,Act. profesionales y técnicas,24.52,765.19,3.2
+51,Ceuta,O,Act. administrativas,167.67,3222.1,5.2
+51,Ceuta,P,Administración pública,39.62,4264.48,0.93
+51,Ceuta,Q,Educación,39.95,1216.33,3.28
+51,Ceuta,R,Sanidad y servicios sociales,138.76,3526.95,3.93
+51,Ceuta,S,Arte y ocio,92.71,1188.24,7.8
+51,Ceuta,T,Otros servicios,169.19,953.1,17.75
+51,Ceuta,U,Hogares (empleo doméstico),1.0,17.0,5.88
+52,Melilla,A,Agricultura y pesca,0.0,5.0,0.0
+52,Melilla,B,Ind. extractivas,0.0,0.0,
+52,Melilla,C,Industria manufacturera,168.76,497.05,33.95
+52,Melilla,D,Energía,0.0,75.0,0.0
+52,Melilla,E,Agua y residuos,52.0,528.33,9.84
+52,Melilla,F,Construcción,825.19,1821.9,45.29
+52,Melilla,G,Comercio,762.57,4098.0,18.61
+52,Melilla,H,Transporte y almacenamiento,68.9,850.86,8.1
+52,Melilla,I,Hostelería,658.24,2045.67,32.18
+52,Melilla,J,Edición y medios,1.0,103.24,0.97
+52,Melilla,K,Telecom. e informática,9.76,196.95,4.96
+52,Melilla,L,Finanzas y seguros,1.0,140.71,0.71
+52,Melilla,M,Inmobiliarias,10.52,75.52,13.93
+52,Melilla,N,Act. profesionales y técnicas,44.14,911.48,4.84
+52,Melilla,O,Act. administrativas,411.1,2933.48,14.01
+52,Melilla,P,Administración pública,52.67,3857.29,1.37
+52,Melilla,Q,Educación,71.0,1480.19,4.8
+52,Melilla,R,Sanidad y servicios sociales,212.19,3886.86,5.46
+52,Melilla,S,Arte y ocio,90.71,1143.95,7.93
+52,Melilla,T,Otros servicios,178.86,839.19,21.31
+52,Melilla,U,Hogares (empleo doméstico),1.0,2.0,50.0

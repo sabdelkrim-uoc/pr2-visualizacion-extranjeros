@@ -1,0 +1,478 @@
+provincia|nacionalidad|sexo|poblacion_total|poblacion_15_64
+Total Nacional|Total|Total|49935642|33151077
+Total Nacional|Total|Hombres|24529019|16706162
+Total Nacional|Total|Mujeres|25406623|16444915
+Total Nacional|Española|Total|42417405|27161849
+Total Nacional|Española|Hombres|20677596|13602456
+Total Nacional|Española|Mujeres|21739809|13559393
+Total Nacional|Extranjera|Total|7518237|5989228
+Total Nacional|Extranjera|Hombres|3851423|3103706
+Total Nacional|Extranjera|Mujeres|3666814|2885522
+Albacete|Total|Total|394744|260335
+Albacete|Total|Hombres|198944|134994
+Albacete|Total|Mujeres|195800|125341
+Albacete|Española|Total|352596|225792
+Albacete|Española|Hombres|174964|114887
+Albacete|Española|Mujeres|177632|110905
+Albacete|Extranjera|Total|42148|34543
+Albacete|Extranjera|Hombres|23980|20107
+Albacete|Extranjera|Mujeres|18168|14436
+Alicante/Alacant|Total|Total|2110866|1391823
+Alicante/Alacant|Total|Hombres|1046798|704902
+Alicante/Alacant|Total|Mujeres|1064068|686921
+Alicante/Alacant|Española|Total|1552095|1003230
+Alicante/Alacant|Española|Hombres|762984|505699
+Alicante/Alacant|Española|Mujeres|789111|497531
+Alicante/Alacant|Extranjera|Total|558771|388593
+Alicante/Alacant|Extranjera|Hombres|283814|199203
+Alicante/Alacant|Extranjera|Mujeres|274957|189390
+Almería|Total|Total|790190|537070
+Almería|Total|Hombres|403670|281187
+Almería|Total|Mujeres|386520|255883
+Almería|Española|Total|600265|392871
+Almería|Española|Hombres|297621|198460
+Almería|Española|Mujeres|302644|194411
+Almería|Extranjera|Total|189925|144199
+Almería|Extranjera|Hombres|106049|82727
+Almería|Extranjera|Mujeres|83876|61472
+Araba/Álava|Total|Total|347035|222250
+Araba/Álava|Total|Hombres|171242|112853
+Araba/Álava|Total|Mujeres|175793|109397
+Araba/Álava|Española|Total|303691|186580
+Araba/Álava|Española|Hombres|148514|93763
+Araba/Álava|Española|Mujeres|155177|92817
+Araba/Álava|Extranjera|Total|43344|35670
+Araba/Álava|Extranjera|Hombres|22728|19090
+Araba/Álava|Extranjera|Mujeres|20616|16580
+Asturias|Total|Total|1029426|634363
+Asturias|Total|Hombres|492125|314962
+Asturias|Total|Mujeres|537301|319401
+Asturias|Española|Total|943046|564951
+Asturias|Española|Hombres|450169|281062
+Asturias|Española|Mujeres|492877|283889
+Asturias|Extranjera|Total|86380|69412
+Asturias|Extranjera|Hombres|41956|33900
+Asturias|Extranjera|Mujeres|44424|35512
+Ávila|Total|Total|163152|99686
+Ávila|Total|Hombres|82085|51256
+Ávila|Total|Mujeres|81067|48430
+Ávila|Española|Total|144874|85464
+Ávila|Española|Hombres|72861|44012
+Ávila|Española|Mujeres|72013|41452
+Ávila|Extranjera|Total|18278|14222
+Ávila|Extranjera|Hombres|9224|7244
+Ávila|Extranjera|Mujeres|9054|6978
+Badajoz|Total|Total|668395|435085
+Badajoz|Total|Hombres|329827|219227
+Badajoz|Total|Mujeres|338568|215858
+Badajoz|Española|Total|634678|408158
+Badajoz|Española|Hombres|313523|206376
+Badajoz|Española|Mujeres|321155|201782
+Badajoz|Extranjera|Total|33717|26927
+Badajoz|Extranjera|Hombres|16304|12851
+Badajoz|Extranjera|Mujeres|17413|14076
+Balears, Illes|Total|Total|1268917|887749
+Balears, Illes|Total|Hombres|632002|451344
+Balears, Illes|Total|Mujeres|636915|436405
+Balears, Illes|Española|Total|988230|663272
+Balears, Illes|Española|Hombres|487983|334362
+Balears, Illes|Española|Mujeres|500247|328910
+Balears, Illes|Extranjera|Total|280687|224477
+Balears, Illes|Extranjera|Hombres|144019|116982
+Balears, Illes|Extranjera|Mujeres|136668|107495
+Barcelona|Total|Total|6042786|4081658
+Barcelona|Total|Hombres|2969192|2068509
+Barcelona|Total|Mujeres|3073594|2013149
+Barcelona|Española|Total|4907159|3132218
+Barcelona|Española|Hombres|2368853|1558610
+Barcelona|Española|Mujeres|2538306|1573608
+Barcelona|Extranjera|Total|1135627|949440
+Barcelona|Extranjera|Hombres|600339|509899
+Barcelona|Extranjera|Mujeres|535288|439541
+Bizkaia|Total|Total|1176724|749872
+Bizkaia|Total|Hombres|570709|377184
+Bizkaia|Total|Mujeres|606015|372688
+Bizkaia|Española|Total|1052035|644648
+Bizkaia|Española|Hombres|505295|321176
+Bizkaia|Española|Mujeres|546740|323472
+Bizkaia|Extranjera|Total|124689|105224
+Bizkaia|Extranjera|Hombres|65414|56008
+Bizkaia|Extranjera|Mujeres|59275|49216
+Burgos|Total|Total|368916|231053
+Burgos|Total|Hombres|184794|118881
+Burgos|Total|Mujeres|184122|112172
+Burgos|Española|Total|323008|193657
+Burgos|Española|Hombres|160935|99160
+Burgos|Española|Mujeres|162073|94497
+Burgos|Extranjera|Total|45908|37396
+Burgos|Extranjera|Hombres|23859|19721
+Burgos|Extranjera|Mujeres|22049|17675
+Cáceres|Total|Total|388365|243580
+Cáceres|Total|Hombres|192545|124132
+Cáceres|Total|Mujeres|195820|119448
+Cáceres|Española|Total|367090|226725
+Cáceres|Española|Hombres|181736|115539
+Cáceres|Española|Mujeres|185354|111186
+Cáceres|Extranjera|Total|21275|16855
+Cáceres|Extranjera|Hombres|10809|8593
+Cáceres|Extranjera|Mujeres|10466|8262
+Cádiz|Total|Total|1268659|851767
+Cádiz|Total|Hombres|625303|428145
+Cádiz|Total|Mujeres|643356|423622
+Cádiz|Española|Total|1192610|791931
+Cádiz|Española|Hombres|585713|396692
+Cádiz|Española|Mujeres|606897|395239
+Cádiz|Extranjera|Total|76049|59836
+Cádiz|Extranjera|Hombres|39590|31453
+Cádiz|Extranjera|Mujeres|36459|28383
+Cantabria|Total|Total|600599|383936
+Cantabria|Total|Hombres|291347|191817
+Cantabria|Total|Mujeres|309252|192119
+Cantabria|Española|Total|546237|339729
+Cantabria|Española|Hombres|264499|169803
+Cantabria|Española|Mujeres|281738|169926
+Cantabria|Extranjera|Total|54362|44207
+Cantabria|Extranjera|Hombres|26848|22014
+Cantabria|Extranjera|Mujeres|27514|22193
+Castellón/Castelló|Total|Total|651032|431978
+Castellón/Castelló|Total|Hombres|324541|220491
+Castellón/Castelló|Total|Mujeres|326491|211487
+Castellón/Castelló|Española|Total|516134|327035
+Castellón/Castelló|Española|Hombres|256012|166630
+Castellón/Castelló|Española|Mujeres|260122|160405
+Castellón/Castelló|Extranjera|Total|134898|104943
+Castellón/Castelló|Extranjera|Hombres|68529|53861
+Castellón/Castelló|Extranjera|Mujeres|66369|51082
+Ciudad Real|Total|Total|502056|326285
+Ciudad Real|Total|Hombres|250055|167729
+Ciudad Real|Total|Mujeres|252001|158556
+Ciudad Real|Española|Total|453480|286770
+Ciudad Real|Española|Hombres|224271|146376
+Ciudad Real|Española|Mujeres|229209|140394
+Ciudad Real|Extranjera|Total|48576|39515
+Ciudad Real|Extranjera|Hombres|25784|21353
+Ciudad Real|Extranjera|Mujeres|22792|18162
+Córdoba|Total|Total|774026|502329
+Córdoba|Total|Hombres|378833|252725
+Córdoba|Total|Mujeres|395193|249604
+Córdoba|Española|Total|738723|473767
+Córdoba|Española|Hombres|361737|238908
+Córdoba|Española|Mujeres|376986|234859
+Córdoba|Extranjera|Total|35303|28562
+Córdoba|Extranjera|Hombres|17096|13817
+Córdoba|Extranjera|Mujeres|18207|14745
+Coruña, A|Total|Total|1149157|721501
+Coruña, A|Total|Hombres|552501|358756
+Coruña, A|Total|Mujeres|596656|362745
+Coruña, A|Española|Total|1064043|652752
+Coruña, A|Española|Hombres|509851|323720
+Coruña, A|Española|Mujeres|554192|329032
+Coruña, A|Extranjera|Total|85114|68749
+Coruña, A|Extranjera|Hombres|42650|35036
+Coruña, A|Extranjera|Mujeres|42464|33713
+Cuenca|Total|Total|201899|129203
+Cuenca|Total|Hombres|102174|67360
+Cuenca|Total|Mujeres|99725|61843
+Cuenca|Española|Total|169538|103352
+Cuenca|Española|Hombres|85162|53580
+Cuenca|Española|Mujeres|84376|49772
+Cuenca|Extranjera|Total|32361|25851
+Cuenca|Extranjera|Hombres|17012|13780
+Cuenca|Extranjera|Mujeres|15349|12071
+Gipuzkoa|Total|Total|737554|468729
+Gipuzkoa|Total|Hombres|361311|237164
+Gipuzkoa|Total|Mujeres|376243|231565
+Gipuzkoa|Española|Total|658153|403359
+Gipuzkoa|Española|Hombres|319670|202409
+Gipuzkoa|Española|Mujeres|338483|200950
+Gipuzkoa|Extranjera|Total|79401|65370
+Gipuzkoa|Extranjera|Hombres|41641|34755
+Gipuzkoa|Extranjera|Mujeres|37760|30615
+Girona|Total|Total|842166|561610
+Girona|Total|Hombres|422801|288797
+Girona|Total|Mujeres|419365|272813
+Girona|Española|Total|657601|417135
+Girona|Española|Hombres|324046|209873
+Girona|Española|Mujeres|333555|207262
+Girona|Extranjera|Total|184565|144475
+Girona|Extranjera|Hombres|98755|78924
+Girona|Extranjera|Mujeres|85810|65551
+Granada|Total|Total|961881|637838
+Granada|Total|Hombres|473329|320487
+Granada|Total|Mujeres|488552|317351
+Granada|Española|Total|864885|561781
+Granada|Española|Hombres|423769|281326
+Granada|Española|Mujeres|441116|280455
+Granada|Extranjera|Total|96996|76057
+Granada|Extranjera|Hombres|49560|39161
+Granada|Extranjera|Mujeres|47436|36896
+Guadalajara|Total|Total|294890|203102
+Guadalajara|Total|Hombres|150030|105379
+Guadalajara|Total|Mujeres|144860|97723
+Guadalajara|Española|Total|243332|161909
+Guadalajara|Española|Hombres|123265|83573
+Guadalajara|Española|Mujeres|120067|78336
+Guadalajara|Extranjera|Total|51558|41193
+Guadalajara|Extranjera|Hombres|26765|21806
+Guadalajara|Extranjera|Mujeres|24793|19387
+Huelva|Total|Total|545010|370213
+Huelva|Total|Hombres|270986|187873
+Huelva|Total|Mujeres|274024|182340
+Huelva|Española|Total|476613|312741
+Huelva|Española|Hombres|236132|158503
+Huelva|Española|Mujeres|240481|154238
+Huelva|Extranjera|Total|68397|57472
+Huelva|Extranjera|Hombres|34854|29370
+Huelva|Extranjera|Mujeres|33543|28102
+Huesca|Total|Total|235019|150820
+Huesca|Total|Hombres|120301|79925
+Huesca|Total|Mujeres|114718|70895
+Huesca|Española|Total|194472|117697
+Huesca|Española|Hombres|97783|61169
+Huesca|Española|Mujeres|96689|56528
+Huesca|Extranjera|Total|40547|33123
+Huesca|Extranjera|Hombres|22518|18756
+Huesca|Extranjera|Mujeres|18029|14367
+Jaén|Total|Total|621044|405440
+Jaén|Total|Hombres|308368|207196
+Jaén|Total|Mujeres|312676|198244
+Jaén|Española|Total|588082|378611
+Jaén|Española|Hombres|290575|192499
+Jaén|Española|Mujeres|297507|186112
+Jaén|Extranjera|Total|32962|26829
+Jaén|Extranjera|Hombres|17793|14697
+Jaén|Extranjera|Mujeres|15169|12132
+León|Total|Total|451799|272838
+León|Total|Hombres|220332|137684
+León|Total|Mujeres|231467|135154
+León|Española|Total|417033|244791
+León|Española|Hombres|202589|123241
+León|Española|Mujeres|214444|121550
+León|Extranjera|Total|34766|28047
+León|Extranjera|Hombres|17743|14443
+León|Extranjera|Mujeres|17023|13604
+Lleida|Total|Total|469284|311836
+Lleida|Total|Hombres|242296|167239
+Lleida|Total|Mujeres|226988|144597
+Lleida|Española|Total|361739|223534
+Lleida|Española|Hombres|180281|115075
+Lleida|Española|Mujeres|181458|108459
+Lleida|Extranjera|Total|107545|88302
+Lleida|Extranjera|Hombres|62015|52164
+Lleida|Extranjera|Mujeres|45530|36138
+Lugo|Total|Total|329125|196631
+Lugo|Total|Hombres|160269|98844
+Lugo|Total|Mujeres|168856|97787
+Lugo|Española|Total|297865|170887
+Lugo|Española|Hombres|143925|85218
+Lugo|Española|Mujeres|153940|85669
+Lugo|Extranjera|Total|31260|25744
+Lugo|Extranjera|Hombres|16344|13626
+Lugo|Extranjera|Mujeres|14916|12118
+Madrid|Total|Total|7230432|4914140
+Madrid|Total|Hombres|3464731|2408268
+Madrid|Total|Mujeres|3765701|2505872
+Madrid|Española|Total|5983691|3882065
+Madrid|Española|Hombres|2859672|1904268
+Madrid|Española|Mujeres|3124019|1977797
+Madrid|Extranjera|Total|1246741|1032075
+Madrid|Extranjera|Hombres|605059|504000
+Madrid|Extranjera|Mujeres|641682|528075
+Málaga|Total|Total|1822763|1230772
+Málaga|Total|Hombres|891209|610649
+Málaga|Total|Mujeres|931554|620123
+Málaga|Española|Total|1459052|968596
+Málaga|Española|Hombres|712157|481794
+Málaga|Española|Mujeres|746895|486802
+Málaga|Extranjera|Total|363711|262176
+Málaga|Extranjera|Hombres|179052|128855
+Málaga|Extranjera|Mujeres|184659|133321
+Murcia|Total|Total|1619944|1095793
+Murcia|Total|Hombres|810748|560742
+Murcia|Total|Mujeres|809196|535051
+Murcia|Española|Total|1346731|884494
+Murcia|Española|Hombres|663959|445499
+Murcia|Española|Mujeres|682772|438995
+Murcia|Extranjera|Total|273213|211299
+Murcia|Extranjera|Hombres|146789|115243
+Murcia|Extranjera|Mujeres|126424|96056
+Navarra|Total|Total|693687|452348
+Navarra|Total|Hombres|344109|229835
+Navarra|Total|Mujeres|349578|222513
+Navarra|Española|Total|596672|374400
+Navarra|Española|Hombres|293608|188722
+Navarra|Española|Mujeres|303064|185678
+Navarra|Extranjera|Total|97015|77948
+Navarra|Extranjera|Hombres|50501|41113
+Navarra|Extranjera|Mujeres|46514|36835
+Ourense|Total|Total|307962|179931
+Ourense|Total|Hombres|148146|89765
+Ourense|Total|Mujeres|159816|90166
+Ourense|Española|Total|278973|157069
+Ourense|Española|Hombres|133925|78442
+Ourense|Española|Mujeres|145048|78627
+Ourense|Extranjera|Total|28989|22862
+Ourense|Extranjera|Hombres|14221|11323
+Ourense|Extranjera|Mujeres|14768|11539
+Palencia|Total|Total|161109|97705
+Palencia|Total|Hombres|80332|50329
+Palencia|Total|Mujeres|80777|47376
+Palencia|Española|Total|146535|85908
+Palencia|Española|Hombres|72699|44045
+Palencia|Española|Mujeres|73836|41863
+Palencia|Extranjera|Total|14574|11797
+Palencia|Extranjera|Hombres|7633|6284
+Palencia|Extranjera|Mujeres|6941|5513
+Palmas, Las|Total|Total|1182135|838531
+Palmas, Las|Total|Hombres|585851|421788
+Palmas, Las|Total|Mujeres|596284|416743
+Palmas, Las|Española|Total|1008433|704565
+Palmas, Las|Española|Hombres|498295|354001
+Palmas, Las|Española|Mujeres|510138|350564
+Palmas, Las|Extranjera|Total|173702|133966
+Palmas, Las|Extranjera|Hombres|87556|67787
+Palmas, Las|Extranjera|Mujeres|86146|66179
+Pontevedra|Total|Total|953107|610641
+Pontevedra|Total|Hombres|460271|304747
+Pontevedra|Total|Mujeres|492836|305894
+Pontevedra|Española|Total|891274|560690
+Pontevedra|Española|Hombres|429613|279733
+Pontevedra|Española|Mujeres|461661|280957
+Pontevedra|Extranjera|Total|61833|49951
+Pontevedra|Extranjera|Hombres|30658|25014
+Pontevedra|Extranjera|Mujeres|31175|24937
+Rioja, La|Total|Total|331894|213805
+Rioja, La|Total|Hombres|163975|108125
+Rioja, La|Total|Mujeres|167919|105680
+Rioja, La|Española|Total|279711|172457
+Rioja, La|Española|Hombres|137590|87031
+Rioja, La|Española|Mujeres|142121|85426
+Rioja, La|Extranjera|Total|52183|41348
+Rioja, La|Extranjera|Hombres|26385|21094
+Rioja, La|Extranjera|Mujeres|25798|20254
+Salamanca|Total|Total|331514|201741
+Salamanca|Total|Hombres|160716|100664
+Salamanca|Total|Mujeres|170798|101077
+Salamanca|Española|Total|304571|179756
+Salamanca|Española|Hombres|147637|89939
+Salamanca|Española|Mujeres|156934|89817
+Salamanca|Extranjera|Total|26943|21985
+Salamanca|Extranjera|Hombres|13079|10725
+Salamanca|Extranjera|Mujeres|13864|11260
+Santa Cruz de Tenerife|Total|Total|1097719|764065
+Santa Cruz de Tenerife|Total|Hombres|538425|382217
+Santa Cruz de Tenerife|Total|Mujeres|559294|381848
+Santa Cruz de Tenerife|Española|Total|922629|634603
+Santa Cruz de Tenerife|Española|Hombres|450962|317018
+Santa Cruz de Tenerife|Española|Mujeres|471667|317585
+Santa Cruz de Tenerife|Extranjera|Total|175090|129462
+Santa Cruz de Tenerife|Extranjera|Hombres|87463|65199
+Santa Cruz de Tenerife|Extranjera|Mujeres|87627|64263
+Segovia|Total|Total|161791|103735
+Segovia|Total|Hombres|81192|53255
+Segovia|Total|Mujeres|80599|50480
+Segovia|Española|Total|136305|83182
+Segovia|Española|Hombres|68403|42908
+Segovia|Española|Mujeres|67902|40274
+Segovia|Extranjera|Total|25486|20553
+Segovia|Extranjera|Hombres|12789|10347
+Segovia|Extranjera|Mujeres|12697|10206
+Sevilla|Total|Total|2008011|1359011
+Sevilla|Total|Hombres|980284|678089
+Sevilla|Total|Mujeres|1027727|680922
+Sevilla|Española|Total|1876475|1248575
+Sevilla|Española|Hombres|915453|623338
+Sevilla|Española|Mujeres|961022|625237
+Sevilla|Extranjera|Total|131536|110436
+Sevilla|Extranjera|Hombres|64831|54751
+Sevilla|Extranjera|Mujeres|66705|55685
+Soria|Total|Total|90981|56384
+Soria|Total|Hombres|46175|29362
+Soria|Total|Mujeres|44806|27022
+Soria|Española|Total|78048|46045
+Soria|Española|Hombres|39444|23878
+Soria|Española|Mujeres|38604|22167
+Soria|Extranjera|Total|12933|10339
+Soria|Extranjera|Hombres|6731|5484
+Soria|Extranjera|Mujeres|6202|4855
+Tarragona|Total|Total|899716|596262
+Tarragona|Total|Hombres|451935|307549
+Tarragona|Total|Mujeres|447781|288713
+Tarragona|Española|Total|717899|452832
+Tarragona|Española|Hombres|354735|229334
+Tarragona|Española|Mujeres|363164|223498
+Tarragona|Extranjera|Total|181817|143430
+Tarragona|Extranjera|Hombres|97200|78215
+Tarragona|Extranjera|Mujeres|84617|65215
+Teruel|Total|Total|137723|86624
+Teruel|Total|Hombres|70545|45667
+Teruel|Total|Mujeres|67178|40957
+Teruel|Española|Total|116641|69718
+Teruel|Española|Hombres|59155|36343
+Teruel|Española|Mujeres|57486|33375
+Teruel|Extranjera|Total|21082|16906
+Teruel|Extranjera|Hombres|11390|9324
+Teruel|Extranjera|Mujeres|9692|7582
+Toledo|Total|Total|783620|521702
+Toledo|Total|Hombres|394240|267782
+Toledo|Total|Mujeres|389380|253920
+Toledo|Española|Total|668782|431182
+Toledo|Española|Hombres|335499|220888
+Toledo|Española|Mujeres|333283|210294
+Toledo|Extranjera|Total|114838|90520
+Toledo|Extranjera|Hombres|58741|46894
+Toledo|Extranjera|Mujeres|56097|43626
+Valencia/València|Total|Total|2840303|1907930
+Valencia/València|Total|Hombres|1393183|960932
+Valencia/València|Total|Mujeres|1447120|946998
+Valencia/València|Española|Total|2341810|1508574
+Valencia/València|Española|Hombres|1141465|757691
+Valencia/València|Española|Mujeres|1200345|750883
+Valencia/València|Extranjera|Total|498493|399356
+Valencia/València|Extranjera|Hombres|251718|203241
+Valencia/València|Extranjera|Mujeres|246775|196115
+Valladolid|Total|Total|538619|339323
+Valladolid|Total|Hombres|262490|170311
+Valladolid|Total|Mujeres|276129|169012
+Valladolid|Española|Total|489746|299857
+Valladolid|Española|Hombres|237804|150208
+Valladolid|Española|Mujeres|251942|149649
+Valladolid|Extranjera|Total|48873|39466
+Valladolid|Extranjera|Hombres|24686|20103
+Valladolid|Extranjera|Mujeres|24187|19363
+Zamora|Total|Total|165760|96348
+Zamora|Total|Hombres|82319|49585
+Zamora|Total|Mujeres|83441|46763
+Zamora|Española|Total|153671|86613
+Zamora|Española|Hombres|76162|44609
+Zamora|Española|Mujeres|77509|42004
+Zamora|Extranjera|Total|12089|9735
+Zamora|Extranjera|Hombres|6157|4976
+Zamora|Extranjera|Mujeres|5932|4759
+Zaragoza|Total|Total|1020744|665795
+Zaragoza|Total|Hombres|503565|339782
+Zaragoza|Total|Mujeres|517179|326013
+Zaragoza|Española|Total|856306|531332
+Zaragoza|Española|Hombres|416514|267556
+Zaragoza|Española|Mujeres|439792|263776
+Zaragoza|Extranjera|Total|164438|134463
+Zaragoza|Extranjera|Hombres|87051|72226
+Zaragoza|Extranjera|Mujeres|77387|62237
+Ceuta|Total|Total|84496|58974
+Ceuta|Total|Hombres|42599|30171
+Ceuta|Total|Mujeres|41897|28803
+Ceuta|Española|Total|78408|53834
+Ceuta|Española|Hombres|39768|27791
+Ceuta|Española|Mujeres|38640|26043
+Ceuta|Extranjera|Total|6088|5140
+Ceuta|Extranjera|Hombres|2831|2380
+Ceuta|Extranjera|Mujeres|3257|2760
+Melilla|Total|Total|86896|58937
+Melilla|Total|Hombres|43269|29506
+Melilla|Total|Mujeres|43627|29431
+Melilla|Española|Total|75735|50155
+Melilla|Española|Hombres|38359|25719
+Melilla|Española|Mujeres|37376|24436
+Melilla|Extranjera|Total|11161|8782
+Melilla|Extranjera|Hombres|4910|3787
+Melilla|Extranjera|Mujeres|6251|4995

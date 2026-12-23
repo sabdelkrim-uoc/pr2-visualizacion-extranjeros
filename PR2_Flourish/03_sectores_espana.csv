@@ -1,0 +1,24 @@
+secc,sector,grupo,ext,ext_UE,ext_noUE,total,pct_ext,pct_ext_UE,pct_ext_noUE,cuota_sobre_ext
+SE,Empleo doméstico: Sistema Especial de Hogar,Sistema especial (RG),204580.43,,,399486.71,51.21,,,5.5
+SE,Agricultura: Sistema Especial Agrario,Sistema especial (RG),293842.52,,,676651.43,43.43,,,7.91
+I,Hostelería,Sección CNAE (RG y RETA),602488.86,126887.57,475601.29,1876825.48,32.1,6.76,25.34,18.75
+F,Construcción,Sección CNAE (RG y RETA),412941.67,83092.96,329848.71,1533493.0,26.93,5.42,21.51,12.85
+O,Act. administrativas,Sección CNAE (RG y RETA),350915.43,80285.48,270629.95,1687588.48,20.79,4.76,16.04,10.92
+H,Transporte y almacenamiento,Sección CNAE (RG y RETA),231375.95,79321.19,152054.76,1209553.95,19.13,6.56,12.57,7.2
+T,Otros servicios,Sección CNAE (RG y RETA),141278.86,29950.15,111328.71,815640.48,17.32,3.67,13.65,4.4
+M,Inmobiliarias,Sección CNAE (RG y RETA),43873.0,19606.52,24266.48,253560.95,17.3,7.73,9.57,1.37
+K,Telecom. e informática,Sección CNAE (RG y RETA),109819.19,51563.67,58255.52,655085.19,16.76,7.87,8.89,3.42
+G,Comercio,Sección CNAE (RG y RETA),487281.48,118850.43,368431.05,3242343.95,15.03,3.67,11.36,15.17
+U,Hogares (empleo doméstico),Sección CNAE (RG y RETA),4207.43,1647.43,2560.0,35297.81,11.92,4.67,7.25,0.13
+S,Arte y ocio,Sección CNAE (RG y RETA),51859.43,18549.67,33309.76,443696.81,11.69,4.18,7.51,1.61
+C,Industria manufacturera,Sección CNAE (RG y RETA),260480.57,72847.81,187632.76,2272683.24,11.46,3.21,8.26,8.11
+N,Act. profesionales y técnicas,Sección CNAE (RG y RETA),153419.1,71230.29,82188.81,1355279.05,11.32,5.26,6.06,4.78
+A,Agricultura y pesca,Sección CNAE (RG y RETA),37067.33,10565.57,26501.76,349324.76,10.61,3.02,7.59,1.15
+J,Edición y medios,Sección CNAE (RG y RETA),12413.9,6061.23,6352.67,146616.19,8.47,4.13,4.33,0.39
+B,Ind. extractivas,Sección CNAE (RG y RETA),1747.48,666.29,1081.19,21715.95,8.05,3.07,4.98,0.05
+R,Sanidad y servicios sociales,Sección CNAE (RG y RETA),164789.95,42785.52,122004.43,2217221.43,7.43,1.93,5.5,5.13
+E,Agua y residuos,Sección CNAE (RG y RETA),12826.38,2976.57,9849.81,182119.24,7.04,1.63,5.41,0.4
+L,Finanzas y seguros,Sección CNAE (RG y RETA),25667.1,13033.72,12633.38,407752.71,6.29,3.2,3.1,0.8
+Q,Educación,Sección CNAE (RG y RETA),86546.48,36481.38,50065.1,1486523.57,5.82,2.45,3.37,2.69
+D,Energía,Sección CNAE (RG y RETA),2417.86,926.62,1491.24,44371.33,5.45,2.09,3.36,0.08
+P,Administración pública,Sección CNAE (RG y RETA),18445.05,5829.43,12615.62,1235099.57,1.49,0.47,1.02,0.57
